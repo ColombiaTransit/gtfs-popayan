@@ -20,7 +20,8 @@
       "headsigns": [
         "Matamoros",
         "Occidente"
-      ]
+      ],
+      "digest": "sha256:604472a720588dcbbf619f457e0dd404061961ca15ff49d21dcad17cd10566b7"
     },
     {
       "route_id": "TL4BT",
@@ -30,7 +31,8 @@
       "headsigns": [
         "Megacolegio",
         "Occidente"
-      ]
+      ],
+      "digest": "sha256:2e9614e67a1496472975ded085f0c357c1e466a82c04f34d87bdeac21f96f78a"
     },
     {
       "route_id": "TL3BT",
@@ -40,7 +42,8 @@
       "headsigns": [
         "Terraplaza",
         "Occidente"
-      ]
+      ],
+      "digest": "sha256:1301a2e34d66a378dfdf11c946f1c9d4f8bec024f14a6430a0e28419266f8983"
     }
   ],
   "service_period": {
