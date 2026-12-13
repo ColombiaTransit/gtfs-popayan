@@ -1,0 +1,26 @@
+route_id,source_sheet,origin_summary,destination_summary,length_km_summary,cycle_min,available_fleet,interval_min_summary,peak_fov_value,source_images,notes
+SC1M,SC1M FOVHP 13,Matamoros,Chirimia,23.35,81,7,12,12,image8.png;image18.png,ST1MF in title
+SC2M,SC2M FOVHP 12,Matamoros,Lomas de Granada,29.24,152,15,10,14,image7.png;image12.png,
+SC7M,SC7M FOVHP 13,Los Tendidos,San Milan,49.64,146,11,12,13,image3.png;image23.png,
+SC8M,SC8M FOVHP 8,Figueroa,Clinica ES,43.18,142,7,20,8,image14.png;image15.png,Title says Fogon de la Abuela
+SC9M,SC9M FOVHP 11,Los Tendidos,Lame,46.64,148,12,12,11,image20.png;image11.png,
+TP1BT, TP1B FOVHP 13,Despacho,La Paz,28.1,102,11,9.1,14,image10.png;image5.png,
+TP2BT,TP2B FOVHP 11,Despacho,La Paz,37.6,150,12,12,12,image21.png;image9.png,Title says Atardeceres de la Pradera
+TP9M,TP9M FOVHP 11,La Venta,Centro,62.23,175,13,13,11,image1.png;image13.png,
+TP10M,TP10M FOVHP 18,Lomas de Granada,Atardeceres Pradera,35,134,17,8,17,image24.png,
+TP8BT,TP8B FOVHP 8,Despacho,Calle 73 N,35.38,156,5,30,11,image22.png,
+TL1BT,TL1B FOVHP 13,Despacho,Penitenciaria,43.2,150,15,10,13,image19.png;image2.png,
+TL2BT,TL2B FOVHP 16,Despacho,Calle 73N,34,107,16,6,19,image6.png;image25.png,
+TL3BT,TL3B FOVHP 14,Despacho,Terraplaza,39,102,8,14,13,image4.png;image31.png,
+TL4BT,TL4B FOVHP 6,Despacho,Megacolegio,33.3,118,6,20,9,image45.png;image32.png,
+TL7BT,TL7B FOVHP 8,Lomas,Puente Seco,31.1,112,8,14,12,image28.png;image41.png,
+TL1M,TL1M FOVHP 10,Despacho,Calle 73 N,28.9,118,9,13,13,image48.png;image27.png,
+TL3M,TL3M FOVHP 5,Despacho,Hospital Norte,37.05,143,5,30,8,image29.png;image33.png,
+TL5M,TL5M FOVHP 7,Lomas,Calle 73N,34.5,115,9,15,7,image39.png;image30.png,
+TP5M,TP5M FOVHP 11,La Paz,Los Sauces,24.5,94,9,10,11,image43.png;image26.png,Title length 35.23 differs
+TP8M,TP8M FOVHP 8,Dos Brazos,La Sabana,27.2,117,7,15,8,image34.png;image36.png,Title says Complejo Deportivo
+TP11M,TP11M FOVHP 5,Dos Brazos,La Sabana,50.2,133,12,11,6,image10.png;image5.png,WRONG duplicate TP1BT images; do not use
+TP6BT,TP6B FOVHP 10,Despacho,Calle 73IN,32.5,145,12,12,17,image37.png;image46.png,Destination spelling needs verification
+TT1M,TT1M CHUNE FOVHPP 8,Los llanos,Lomas de Granada,43.34,135,10,12,,image38.png;image35.png,Title says Bello Horizonte market to Cajamarca; secondary interval value 13.5
+TT4M,TT4M FOVHP 6,Guacas,Brisas de Pubenza,42.63,144,10,12,6,image47.png;image44.png,
+TT6M,TT6M FOVHP 9,Los llanos,Cajamarca,44.81,92,8,12,11,image40.png;image42.png,
