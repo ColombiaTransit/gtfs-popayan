@@ -1,0 +1,96 @@
+name: Street topology audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/street-topology.yml'
+      - 'research/itineraries-2022-*.json'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find candidate roads and intersections
+        env:
+          OVERPASS_URL: ${{ vars.OVERPASS_URL }}
+        shell: python
+        run: |
+          import collections, json, os, re, unicodedata, urllib.request, urllib.parse
+          from pathlib import Path
+          endpoint = os.environ.get("OVERPASS_URL", "").rstrip("/")
+          if not endpoint:
+              raise SystemExit("Private OVERPASS_URL required")
+          if not endpoint.endswith("/interpreter"):
+              endpoint += "/interpreter"
+          # Expanded provisional extent includes northern and western rural corridors.
+          bbox = "(2.32,-76.78,2.70,-76.47)"
+          query = '[out:json][timeout:120];way["highway"]["name"]' + bbox + ';out geom;'
+          req = urllib.request.Request(endpoint, data=urllib.parse.urlencode({"data":query}).encode(), headers={"User-Agent":"Mozilla/5.0","Accept":"application/json","Content-Type":"application/x-www-form-urlencoded"})
+          with urllib.request.urlopen(req,timeout=180) as response:
+              osm = json.load(response)
+          if osm.get("remark") or "error" in osm:
+              raise RuntimeError(str(osm.get("remark", osm.get("error"))))
+          def norm(s):
+              s = unicodedata.normalize("NFKD",s.lower())
+              s = "".join(c for c in s if not unicodedata.combining(c))
+              s = re.sub(r"\b(cra|kr|cr)\.?\s*", "carrera ", s)
+              s = re.sub(r"\b(cll|cl)\.?\s*(?=\d)", "calle ", s)
+              s = re.sub(r"\b(transv|tv)\.?\s*", "transversal ", s)
+              s = re.sub(r"\bnorte\b", "n", s)
+              return re.sub(r"[^a-z0-9]","",s)
+          names = collections.defaultdict(set)
+          nodes = collections.defaultdict(set)
+          coords = {}
+          for way in osm.get("elements",[]):
+              if way.get("type") != "way":
+                  continue
+              for field in ("name","alt_name","official_name","loc_name"):
+                  for name in way.get("tags",{}).get(field,"").split(";"):
+                      key = norm(name)
+                      if not key:
+                          continue
+                      names[key].add(way["id"])
+                      for node,geom in zip(way.get("nodes",[]),way.get("geometry",[])):
+                          nodes[key].add(node)
+                          coords[node] = [geom["lon"],geom["lat"]]
+          def road(text):
+              # Parenthetical landmarks stay in source but are not part of road-name lookup.
+              return norm(re.sub(r"\s*\([^)]*\)","",text))
+          def entry(text):
+              key = road(text)
+              return {"source":text,"normalized":key,"osm_way_count":len(names[key]),"osm_way_ids":sorted(names[key])}
+          report = []
+          for path in sorted(Path("research").glob("itineraries-2022-*.json")):
+              for route in json.loads(path.read_text())["routes"]:
+                  for d in route["directions"]:
+                      wp = d["waypoints"]
+                      transitions = []
+                      for a,b in zip(wp,wp[1:]):
+                          ka,kb = road(a),road(b)
+                          if ka==kb or not nodes[ka] or not nodes[kb]:
+                              status = "same_name_or_unresolved"
+                              shared = []
+                          else:
+                              shared = sorted(nodes[ka] & nodes[kb])
+                              status = "candidate_intersection" if shared else "no_shared_osm_node"
+                          transitions.append({"from":a,"to":b,"status":status,"candidates":[{"osm_node_id":n,"coordinates":coords[n]} for n in shared]})
+                      report.append({"route_id":route["route_id"],"direction_id":d["direction_id"],"waypoints":[entry(w) for w in wp],"transitions":transitions})
+          counts = collections.Counter(t["status"] for d in report for t in d["transitions"])
+          output = {"source":"OpenStreetMap contributors (ODbL), private Overpass","bbox":bbox,"directions":len(report),"transition_counts":dict(counts),"routes":report,"warning":"Candidate intersections only. No path selection, stop creation, current service verification or GraphHopper routing performed."}
+          Path("street-topology.json").write_text(json.dumps(output,ensure_ascii=False,indent=2))
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as summary:
+              summary.write("# Street topology audit\n\n")
+              summary.write(f"Directions: {len(report)}\n\n")
+              for k,v in counts.items():
+                  summary.write(f"- {k}: {v}\n")
+              summary.write("\nCandidates only; inspect before routing.\n")
+          if not report:
+              raise SystemExit("No itineraries found")
+      - uses: actions/upload-artifact@v4
+        with:
+          name: street-topology
+          path: street-topology.json
+          if-no-files-found: error
