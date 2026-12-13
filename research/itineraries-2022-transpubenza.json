@@ -1,0 +1,370 @@
+{
+  "source": "User supplied Estudios.xlsx, 2022 field studies; street descriptions only, no basemap copied; reuse pending",
+  "routes": [
+    {
+      "route_id": "TP1BT",
+      "source_code": "TP1B",
+      "source": "Estudios.xlsx/xl/media/image5.png",
+      "status": "historical_2022_unverified_current",
+      "directions": [
+        {
+          "direction_id": 0,
+          "waypoints": [
+            "Sede Operativa Occidente Transpubenza",
+            "Calle 5",
+            "Cra 37",
+            "Cra 38 (Plaza Las Palmas)",
+            "Cra 37",
+            "Calle 9",
+            "Calle 15 (El Mirador)",
+            "Calle 14",
+            "Cra 27A",
+            "Calle 12 (Tomás Cipriano de Mosquera)",
+            "Cra 23",
+            "Calle 5",
+            "Cra 17 (vía lenta)",
+            "Terminal de Transporte",
+            "Cra 9",
+            "SENA",
+            "Calle 71N",
+            "Cra 7B",
+            "Calle 73N (La Paz)",
+            "Cra 4"
+          ]
+        },
+        {
+          "direction_id": 1,
+          "waypoints": [
+            "Calle 73N",
+            "Cra 4",
+            "Calle 70BN (La Paz)",
+            "Calle 71N",
+            "SENA",
+            "Cra 9",
+            "Terminal de Transporte",
+            "Calle 4",
+            "Cementerio",
+            "Cra 23",
+            "Calle 12 (Tomás Cipriano de Mosquera)",
+            "Cra 27A",
+            "Calle 14",
+            "Calle 15 (El Mirador)",
+            "Cra 31",
+            "Calle 9",
+            "Cra 38",
+            "Cra 37",
+            "Variante",
+            "Calle 5",
+            "Sede Operativa Occidente Transpubenza"
+          ]
+        }
+      ],
+      "notes": "Matches BID 2020 street itinerary; verify turnaround at Cra 4."
+    },
+    {
+      "route_id": "TP2BT",
+      "source_code": "TP2B",
+      "source": "Estudios.xlsx/xl/media/image9.png",
+      "status": "historical_2022_unverified_current",
+      "directions": [
+        {
+          "direction_id": 0,
+          "waypoints": [
+            "Despacho Sede Operativa Occidente Transpubenza",
+            "Variante",
+            "Cra 29",
+            "Calle 23 (Las Vegas)",
+            "Calle 22",
+            "Cra 29",
+            "Calle 14",
+            "Cra 27A",
+            "Calle 15 (Tomás Cipriano de Mosquera)",
+            "Calle 11",
+            "Calle 10 (Retiro Alto)",
+            "Cra 21A",
+            "Calle 11",
+            "Cra 20A",
+            "Cra 20",
+            "Calle 14",
+            "Cra 18",
+            "Calle 13",
+            "Cra 6",
+            "Calle 7",
+            "Cra 3",
+            "Calle 15N",
+            "Cra 6",
+            "Calle 25N",
+            "Cra 9",
+            "Transv. 9N",
+            "Variante",
+            "Jardines de Paz",
+            "Atardeceres de la Pradera"
+          ]
+        },
+        {
+          "direction_id": 1,
+          "waypoints": [
+            "Atardeceres de la Pradera",
+            "Jardines de Paz",
+            "Variante",
+            "Transv. 9N",
+            "Cra 9",
+            "Calle 25N",
+            "Cra 6",
+            "Cra 6A",
+            "Calle 1N",
+            "Cra 4",
+            "Calle 13",
+            "Cra 18",
+            "Calle 14",
+            "Cra 20",
+            "Cra 20A",
+            "Calle 11",
+            "Cra 21A",
+            "Calle 10 (Retiro Alto)",
+            "Calle 11",
+            "Calle 15 (Tomás Cipriano de Mosquera)",
+            "Cra 27A",
+            "Calle 14",
+            "Cra 29",
+            "Calle 22",
+            "Calle 23 (Las Vegas)",
+            "Cra 29",
+            "Variante",
+            "Sede Operativa Occidente Transpubenza"
+          ]
+        }
+      ],
+      "notes": "Summary La Paz conflicts with detailed itinerary."
+    },
+    {
+      "route_id": "TP5M",
+      "source_code": "TP5M",
+      "source": "Estudios.xlsx/xl/media/image26.png",
+      "status": "historical_2022_unverified_current",
+      "directions": [
+        {
+          "direction_id": 0,
+          "waypoints": [
+            "Calle 73IN",
+            "Cra 4",
+            "Calle 70BN (La Paz)",
+            "Calle 71N",
+            "SENA",
+            "Cra 9",
+            "Calle 51N",
+            "Calle 47N (Puente)",
+            "Cra 6",
+            "Cra 6A",
+            "Parque Carlos Albán",
+            "Calle 1N",
+            "Cra 4",
+            "Calle 7",
+            "Cra 1e",
+            "Calle 5",
+            "Cra 6E",
+            "Cra 7E",
+            "Cra 6E (Los Sauces) con Calle 17D"
+          ]
+        },
+        {
+          "direction_id": 1,
+          "waypoints": [
+            "Cra 6E (Los Sauces) con Calle 17D",
+            "Calle 17",
+            "Cra 3",
+            "Calle 13",
+            "Cra 6",
+            "Calle 8",
+            "Cra 8",
+            "Calle 4",
+            "Cra 17",
+            "Terminal de Transportes",
+            "Cra 9",
+            "SENA",
+            "Cl71N",
+            "Cra 7B",
+            "Calle 69N",
+            "Cra 2A",
+            "Cra 2 (Matamoros)",
+            "Calle 73 IN"
+          ]
+        }
+      ],
+      "notes": "Verify literal Calle 73IN and Cra 1e spelling. Summary and title distances differ."
+    },
+    {
+      "route_id": "TP8M",
+      "source_code": "TP8M",
+      "source": "Estudios.xlsx/xl/media/image36.png",
+      "status": "historical_2022_unverified_current",
+      "directions": [
+        {
+          "direction_id": 0,
+          "waypoints": [
+            "Vereda Los Dos Brazos",
+            "Vereda El Boquerón",
+            "Cra 9",
+            "Cra 11",
+            "Loma de La Virgen",
+            "Calle 29",
+            "Cra 9",
+            "Calle 13",
+            "Glorieta de La Chirimía",
+            "Cra 17",
+            "Calle 5",
+            "Cra 8",
+            "Glorieta El Paso",
+            "Calle 2N",
+            "Cra 6",
+            "Calle 25N",
+            "Centro Comercial Campanario",
+            "Cra 9 (Vía Secundaria)",
+            "Transv. 9N",
+            "Complejo Deportivo"
+          ]
+        },
+        {
+          "direction_id": 1,
+          "waypoints": [
+            "Complejo Deportivo",
+            "Variante",
+            "Entrepinos",
+            "Cra 17",
+            "La Arboleda",
+            "Calle 60N",
+            "Transv. 9N",
+            "Cra 9",
+            "Terminal de Transporte",
+            "Cra 11",
+            "Calle 3N",
+            "Cra 9",
+            "Glorieta El Paso",
+            "Calle 2N",
+            "Cra 6",
+            "Parque Carlos Albán",
+            "Calle 1N",
+            "Cra 4",
+            "Calle 13",
+            "Galería la 13",
+            "Plaza de Toros",
+            "Cra 9",
+            "Calle 29",
+            "Cra 12",
+            "Loma de La Virgen",
+            "Cra 9",
+            "Vereda El Boquerón",
+            "Vereda Los Dos Brazos"
+          ]
+        }
+      ],
+      "notes": "Summary La Sabana conflicts with detailed itinerary."
+    },
+    {
+      "route_id": "TP6BT",
+      "source_code": "TP6B",
+      "source": "Estudios.xlsx/xl/media/image46.png",
+      "status": "historical_2022_unverified_current",
+      "directions": [
+        {
+          "direction_id": 0,
+          "waypoints": [
+            "Despacho Sede Operativa Occidente Transpubenza",
+            "Calle 5",
+            "Cra 41",
+            "E.S.E. María Occidente",
+            "Calle 2",
+            "Cra 37",
+            "Calle 5",
+            "Cra 17",
+            "Glorieta Chirimía",
+            "Calle 13",
+            "Cra 6",
+            "Calle 7",
+            "Cra 3",
+            "Calle 1N",
+            "Parque Carlos Albán",
+            "Cra 6",
+            "Calle 47N (Puente)",
+            "Calle 51N",
+            "Cra 9",
+            "SENA",
+            "Calle 71N",
+            "Cra 7B",
+            "Calle 73N",
+            "Cra 4 (Matamoros)",
+            "Calle 73 IN"
+          ]
+        },
+        {
+          "direction_id": 1,
+          "waypoints": [
+            "Cra 2",
+            "Calle 73N",
+            "Cra 4",
+            "Calle 70BN",
+            "Calle 71N",
+            "SENA",
+            "Cra 9",
+            "Calle 51N",
+            "Calle 47N (Puente)",
+            "Cra 6",
+            "Cra 6A",
+            "Calle 1N",
+            "Cra 4",
+            "Calle 13",
+            "Cra 6",
+            "Calle 8",
+            "Cra 11",
+            "Calle 6",
+            "Cra 14",
+            "Calle 4",
+            "Cra 23 (Cementerio)",
+            "Calle 5",
+            "Cra 41",
+            "E.S.S. María Occidente",
+            "Calle 2",
+            "Cra 41",
+            "Calle 4",
+            "Cra 43B",
+            "Calle 5",
+            "Despacho Sede Operativa Occidente Transpubenza"
+          ]
+        }
+      ],
+      "notes": "Verify Calle 73 IN and E.S.S. spelling."
+    }
+  ],
+  "unresolved": [
+    {
+      "route_id": "TP9M",
+      "images": [
+        1,
+        13
+      ],
+      "reason": "Two route maps, no written street itinerary; La Venta service extent uncertain after 2025 shortening."
+    },
+    {
+      "route_id": "TP10M",
+      "images": [
+        24
+      ],
+      "reason": "Map only; ends and street sequence need independent verification."
+    },
+    {
+      "route_id": "TP8BT",
+      "images": [
+        22
+      ],
+      "reason": "Map only; street sequence needs independent verification."
+    },
+    {
+      "route_id": "TP11M",
+      "images": [
+        10,
+        5
+      ],
+      "reason": "Duplicate TP1BT images; not usable for TP11M."
+    }
+  ]
+}
