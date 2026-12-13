@@ -25,7 +25,10 @@
         1844140657,
         4818092049,
         5339953744
-      ]
+      ],
+      "chunk_boundary_anchor_nodes": {
+        "12": 9369839550
+      }
     },
     {
       "direction_id": 1,
@@ -75,6 +78,11 @@
       "source": "Estudios.xlsx TL3B FOVHP 14 I47",
       "km": 39,
       "note": "Conflicting operational summary, not discarded; discrepancy requires review."
+    },
+    {
+      "source": "Modelo ETLF SETP Popayán_V2DIC2022busesGNV.xlsx FI D27",
+      "km": 32.24,
+      "note": "Infrastructure model; corroborates explicit directional sum, not independent observed distance."
     }
   ],
   "unresolved": [
@@ -88,6 +96,7 @@
     "Return Calle 4/Carrera 17/Calle 8 uses parallel unnamed road consistent with possible via lenta; actual historical access unverified.",
     "Return Calle 7/Carrera 23 uses current connections and shared Calle 41/Calle 2/Carrera 42/Calle 4 western loop.",
     "Operational length 39 km conflicts with explicit directional sum 32.22 km; geometric success versus either cannot resolve conflict.",
-    "No active 2026 service or passenger stops established."
+    "No active 2026 service or passenger stops established.",
+    "Run 49128459006 rejected outbound chunks 11 and 12 at their shared seam on unnamed bridge: endpoint snap 37.4m. Move seam 12 to existing source-corridor anchor 9369839550 before bridge; preserve reference and all tolerances."
   ]
 }
