@@ -30,7 +30,7 @@ Provisional agency IDs: TL (Translibertad), TT (Transtambo), SC (Sotracauca Mett
 
 ## Historical editor preview — not a passenger feed
 
-The initial `historical-2022-v0.1.0` prerelease workflow builds an **incomplete, expired historical GTFS for editing**: TP1BT, TP6BT, TL4BT and TL3BT (eight candidate directions). It must not be used by journey planners or advertised as current service.
+The historical prerelease workflow builds an **incomplete, expired historical GTFS for editing**. Version 0.1 contains four routes; version 0.2 adds SC2M and TP2BT for six routes (12 candidate directions). It must not be used by journey planners or advertised as current service.
 
 - The original survey data is from 2022; exact active routes in 2026 are unresolved. The user authorized reuse of the supplied source data, but source documents and map images are not redistributed.
 - Route candidates were independently reconstructed on OSM and checked by GraphHopper. Passing geometry QA does not establish historical or current operation.
