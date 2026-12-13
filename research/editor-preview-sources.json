@@ -1,0 +1,58 @@
+{
+  "status": "historical_editor_preview_not_for_passenger_navigation",
+  "route_artifacts": [
+    {
+      "route_id": "TP1BT",
+      "run_id": 49120266889,
+      "artifact_id": 16678094453,
+      "artifact_name": "tp1bt-historical-reconstruction",
+      "digest": "sha256:fe4ff617c436c0d2eef832134f57188e3c0fb37977f4a1fed884449cc95f1cc5",
+      "headsigns": [
+        "La Paz",
+        "Occidente"
+      ]
+    },
+    {
+      "route_id": "TP6BT",
+      "run_id": 49125269872,
+      "artifact_id": 16680741705,
+      "artifact_name": "tp6bt-historical-reconstruction",
+      "headsigns": [
+        "Matamoros",
+        "Occidente"
+      ],
+      "digest": "sha256:604472a720588dcbbf619f457e0dd404061961ca15ff49d21dcad17cd10566b7"
+    },
+    {
+      "route_id": "TL4BT",
+      "run_id": 49125174893,
+      "artifact_id": 16681220994,
+      "artifact_name": "tl4bt-historical-reconstruction",
+      "headsigns": [
+        "Megacolegio",
+        "Occidente"
+      ],
+      "digest": "sha256:2e9614e67a1496472975ded085f0c357c1e466a82c04f34d87bdeac21f96f78a"
+    },
+    {
+      "route_id": "TL3BT",
+      "run_id": 49128570663,
+      "artifact_id": 16682416107,
+      "artifact_name": "tl3bt-historical-reconstruction",
+      "headsigns": [
+        "Terraplaza",
+        "Occidente"
+      ],
+      "digest": "sha256:1301a2e34d66a378dfdf11c946f1c9d4f8bec024f14a6430a0e28419266f8983"
+    }
+  ],
+  "service_period": {
+    "start": "20220401",
+    "end": "20220630",
+    "weekday_only": true,
+    "exclude_colombian_holidays": true,
+    "assumptions": "Illustrative historical weekday service; windows from 2015, intervals and cycle from 2022; not actual day-level dispatch records."
+  },
+  "stop_policy": "No official route-stop assignments available. Use explicitly non-boarding reference endpoints and OSM stop candidates within 35m of shape, all pickup/drop_off=1. No inferred Flex operation. This is an editor-only data package, not an operational GTFS.",
+  "license_note": "User authorized reuse of supplied data; source facts only, no source documents or map images republished. OSM-derived geometry and stop data attributed to OpenStreetMap contributors, ODbL 1.0."
+}

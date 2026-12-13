@@ -1,0 +1,171 @@
+name: Historical editor GTFS
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, historical-gtfs-build]
+    paths:
+      - '.github/workflows/historical-gtfs.yml'
+      - 'scripts/build_editor_gtfs.py'
+      - 'scripts/batch_candidates.py'
+      - 'scripts/fetch_research_osm.py'
+      - 'research/editor-preview-sources.json'
+      - 'research/field-studies-2022.csv'
+      - 'research/operations-2015.csv'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  editor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'networkx>=3,<4' 'shapely>=2,<3' 'requests>=2.32,<3' 'holidays>=0.60,<1'
+      - name: Fetch actual OSM stop objects and independent road evidence
+        env:
+          OVERPASS_URL: ${{ vars.OVERPASS_URL }}
+        run: python scripts/fetch_research_osm.py
+      - name: Download exact reviewed geometry artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          for a in json.loads(Path("research/editor-preview-sources.json").read_text())["route_artifacts"]:
+              data=json.loads(subprocess.check_output(["gh","api",f"repos/ColombiaTransit/gtfs-popayan/actions/artifacts/{a['artifact_id']}"]))
+              assert data["workflow_run"]["id"]==a["run_id"] and data["digest"]==a["digest"] and not data["expired"],a["route_id"]
+              subprocess.run(["gh","run","download",str(a["run_id"]),"--name",a["artifact_name"],"--dir",f"build/reviewed/{a['route_id']}"],check=True)
+          PY
+      - name: Build historical GTFS (all points non-boarding)
+        run: python scripts/build_editor_gtfs.py
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Fetch MobilityData validator
+        run: |
+          curl --fail --silent --show-error --location https://api.github.com/repos/MobilityData/gtfs-validator/releases/latest -o validator-release.json
+          python - <<'PY'
+          import json,urllib.request
+          release=json.load(open("validator-release.json"))
+          assets=[a for a in release["assets"] if a["name"].endswith(".jar") and "cli" in a["name"].lower()]
+          if not assets:
+              assets=[a for a in release["assets"] if a["name"].startswith("gtfs-validator") and a["name"].endswith(".jar") and not any(x in a["name"] for x in ("sources","javadoc","gui"))]
+          assert len(assets)==1,[a["name"] for a in assets]
+          urllib.request.urlretrieve(assets[0]["browser_download_url"],"validator.jar")
+          print("VALIDATOR_VERSION",release["tag_name"])
+          PY
+      - name: Validate GTFS and reject any errors
+        run: |
+          java -jar validator.jar -i build/gtfs-popayan-historical-editor.zip -o build/validation
+          python - <<'PY'
+          import collections,json
+          from pathlib import Path
+          p=Path("build/validation/report.json")
+          report=json.loads(p.read_text())
+          notices=report["notices"]
+          counts=collections.Counter()
+          for n in notices:
+              counts[n["severity"]]+=n["totalNotices"]
+          print("VALIDATOR_COUNTS",dict(counts))
+          for n in notices: print("NOTICE",n["severity"],n["code"],n["totalNotices"])
+          assert not counts.get("ERROR"),"Validator errors prevent release"
+          Path("build/validator-counts.json").write_text(json.dumps(dict(counts),indent=2))
+          PY
+      - name: Attribution and non-passenger release notice
+        run: |
+          cat > build/READ-ME-FIRST.txt <<'EOF'
+          POPAYAN TPC - HISTORICAL EDITOR PREVIEW (2022)
+          NOT FOR PASSENGER NAVIGATION. NOT AN OFFICIAL OR CURRENT FEED.
+          This partial archive contains four historical route candidates.
+          All stops are non-boarding references or unverified OSM associations.
+          Historical example dates are April-June 2022, weekdays only.
+          Intervals and cycle times derive from 2022 field studies; windows
+          from 2015 records are illustrative; times are estimated.
+          No verified passenger stop assignments. No current service confirmed.
+          Source reports and reconstruction code:
+          https://github.com/ColombiaTransit/gtfs-popayan
+          OSM-derived data © OpenStreetMap contributors, ODbL 1.0.
+          https://www.openstreetmap.org/copyright
+          EOF
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: popayan-historical-editor
+          path: |
+            build/gtfs-popayan-historical-editor.zip
+            build/editor-feed-report.json
+            build/validator-counts.json
+            build/validation/
+            build/READ-ME-FIRST.txt
+            validator-release.json
+          if-no-files-found: warn
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: popayan-research-osm
+          path: build/osm/
+          if-no-files-found: error
+          retention-days: 90
+  batch:
+    needs: editor
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'networkx>=3,<4' 'shapely>=2,<3' 'requests>=2.32,<3' 'scipy>=1.13,<2'
+      - uses: actions/download-artifact@v4
+        with:
+          name: popayan-research-osm
+          path: build/osm
+      - run: python scripts/batch_candidates.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: popayan-batch-candidate-research
+          path: build/batch/
+          if-no-files-found: warn
+          retention-days: 90
+  publish:
+    needs: [editor, batch]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: popayan-historical-editor
+          path: release
+      - uses: actions/download-artifact@v4
+        with:
+          name: popayan-batch-candidate-research
+          path: batch
+      - name: Publish historical editor-only prerelease (never latest)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          r=json.loads(Path("release/build/editor-feed-report.json").read_text())
+          c=json.loads(Path("release/build/validator-counts.json").read_text())
+          assert not c.get("ERROR") and r["actual_boarding_assignments_verified"]==0
+          assert r["counts"]["routes"]==4 and r["service_period"]==["20220401","20220630"]
+          assert hashlib.sha256(Path("release/build/gtfs-popayan-historical-editor.zip").read_bytes()).hexdigest()==r["sha256"]
+          PY
+          if gh release view historical-2022-v0.1.0 --repo ColombiaTransit/gtfs-popayan >/dev/null 2>&1; then
+            echo "Historical release already exists; no asset overwrite."
+            exit 0
+          fi
+          gh release create historical-2022-v0.1.0 --repo ColombiaTransit/gtfs-popayan --target "$GITHUB_SHA" --prerelease --latest=false --title "Popayán TPC — historical editor preview 2022 (partial)" --notes-file release/build/READ-ME-FIRST.txt release/build/gtfs-popayan-historical-editor.zip release/build/editor-feed-report.json release/build/validator-counts.json release/build/validation/report.json release/build/READ-ME-FIRST.txt batch/batch-report.json batch/batch-candidates.geojson
