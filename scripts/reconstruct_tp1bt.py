@@ -39,9 +39,13 @@ def build_graph(osm):
             elif t.get("oneway")=="-1": graph.add_edge(b,a,**edge)
     return graph,coords
 
-def route_piece(session,url,profile,reference):
-    steps=max(1,math.ceil(reference.length/120))
-    checks=[reference.interpolate(reference.length*i/steps) for i in range(steps+1)]
+def route_piece(session,url,profile,reference,required_chainages=()):
+    steps=max(1,math.ceil(reference.length/75))
+    positions=sorted({0.0,reference.length,*[reference.length*i/steps for i in range(1,steps)],*required_chainages})
+    filtered=[]
+    for pos in positions:
+        if not filtered or pos-filtered[-1]>0.01: filtered.append(pos)
+    checks=[reference.interpolate(pos) for pos in filtered]
     body={"profile":profile,"points":[unproject((p.x,p.y)) for p in checks],"points_encoded":False,"instructions":False,"calc_points":True,"ch.disable":True,"pass_through":True}
     try:
         r=session.post(url,json=body,timeout=(10,60),allow_redirects=False)
@@ -82,7 +86,7 @@ def main():
     refs=[];routed=[];fragments=[];results=[]
     for d in config["directions"]:
         di=d["direction_id"];anchors=d["anchors"]
-        nodes=[];legs=[]
+        nodes=[];legs=[];anchor_chainages=[0.0];chainage=0.0
         for a,b in zip(anchors,anchors[1:]):
             path=nx.shortest_path(graph,a,b,weight="weight")
             edges=[graph[x][y] for x,y in zip(path,path[1:])]
@@ -92,13 +96,17 @@ def main():
                 else:names.append([e["name"],e["weight"]])
             legs.append({"from_node":a,"to_node":b,"length_m":round(sum(e["weight"] for e in edges),1),"streets":[[n,round(v,1)] for n,v in names]})
             nodes.extend(path if not nodes else path[1:])
+            chainage+=sum(e['weight'] for e in edges)
+            anchor_chainages.append(chainage)
         ref=LineString([project(coords[n]) for n in nodes])
         refs.append(feature(config["route_id"],di,list(ref.coords),status="osm_reference_hypothesis",length_m=round(ref.length,1)))
         # Every reference chunk is checked. Keep individual valid fragments even when a full direction fails.
         count=math.ceil(ref.length/1000); pieces=[];qa=[]
         for i in range(count):
-            part=substring(ref,ref.length*i/count,ref.length*(i+1)/count)
-            line,result=route_piece(session,url,profile,part)
+            lo,hi=ref.length*i/count,ref.length*(i+1)/count
+            part=substring(ref,lo,hi)
+            required=[v-lo for v in anchor_chainages if lo+0.01<v<hi-0.01]
+            line,result=route_piece(session,url,profile,part,required)
             qa.append({"chunk":i,**result})
             if line is not None:
                 pieces.append((i,line))
@@ -118,6 +126,7 @@ def main():
             anchor_distance=max(p.distance(actual) for p in anchor_points)
             # Loops may repeat a location; use reference chunk order instead of nearest global projection.
             whole_haus=actual.hausdorff_distance(ref)
+            row.update(max_anchor_m=round(anchor_distance,1),hausdorff_m=round(whole_haus,1),whole_candidate_m=round(actual.length,1))
             if anchor_distance<=25 and whole_haus<=35 and .85<=actual.length/ref.length<=1.18:
                 row.update(complete=True,routed_m=round(actual.length,1),drive_seconds=round(sum(x["seconds"] for x in qa)),max_anchor_m=round(anchor_distance,1),hausdorff_m=round(whole_haus,1))
                 routed.append(feature(config["route_id"],di,merged,status="graphhopper_historical_candidate",length_m=row["routed_m"],drive_seconds=row["drive_seconds"]))
