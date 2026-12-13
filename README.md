@@ -28,4 +28,15 @@ Provisional agency IDs: TL (Translibertad), TT (Transtambo), SC (Sotracauca Mett
 4. Obtain frequencies and service windows by day type; clearly mark any estimates. Colombian holidays via Python holidays.
 5. Build and validate GTFS; no release until data provenance and service coverage are reviewed.
 
-No GTFS data is published yet.
+## Historical editor preview — not a passenger feed
+
+The initial `historical-2022-v0.1.0` prerelease workflow builds an **incomplete, expired historical GTFS for editing**: TP1BT, TP6BT, TL4BT and TL3BT (eight candidate directions). It must not be used by journey planners or advertised as current service.
+
+- The original survey data is from 2022; exact active routes in 2026 are unresolved. The user authorized reuse of the supplied source data, but source documents and map images are not redistributed.
+- Route candidates were independently reconstructed on OSM and checked by GraphHopper. Passing geometry QA does not establish historical or current operation.
+- Service dates are April–June 2022, weekday examples only; intervals and cycle times derive from 2022 field studies, service windows from 2015 records are illustrative, and directional times are estimates. Colombian weekday holidays are excluded.
+- OSM stop objects near the candidate paths and explicit geometric endpoint references are included only for editing; **all pickup and drop-off are disabled**. No actual stop-to-route assignment is verified. No Flex operation is inferred.
+- Batch research produces additional unreviewed route hypotheses as separate GeoJSON and diagnostic JSON, not in the GTFS.
+- OSM-derived data: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0. Source inputs and reconstruction code remain available in this repository; release reports pin geometry artifacts. The municipal stop layer remains unavailable.
+
+The workflow publishes a historical prerelease only after zero MobilityData validator errors; it is never promoted to `latest`. A current passenger GTFS remains blocked on current route inventory, reliable stop assignments and day-type service windows.
