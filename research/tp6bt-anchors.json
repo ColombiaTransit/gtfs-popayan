@@ -43,7 +43,6 @@
         1844140655,
         9369839550,
         2103407288,
-        2103407285,
         2464760795,
         429541197,
         1835822100,
@@ -74,6 +73,28 @@
     "Calle 2 to Calle 4 on return uses Carrera 42 rather than Carrera 41; unresolved.",
     "Calle 4/Calle 5 connection named Carrera 43, alternate name Carrera 42B, instead of source Carrera 43B. Verify.",
     "Calle 73I Norte identified in OSM; Carrera 2 junction used as provisional common turnaround.",
-    "Candidate roundtrip approximately 35.3 km versus survey 32.5 km; do not approve based on geometric checks alone."
+    "Candidate roundtrip approximately 35.3 km versus survey 32.5 km; do not approve based on geometric checks alone.",
+    "Round 2: removed the dead-end intermediate anchor 2103407285 after directed OSM analysis showed an exact 79.6m out-and-back along way 833947675. Retains the 191.2m Carrera 6A passage to its Calle 18A junction; exact historical Carrera 6A corridor remains unverified. Reference reduction about 159.2m, not a target-distance adjustment. No other anchors changed."
+  ],
+  "distance_evidence": [
+    {
+      "source": "Estudios.xlsx TP6B FOVHP 10 A40",
+      "km": 32.18,
+      "directions_km": [
+        15.92,
+        16.26
+      ],
+      "note": "heading"
+    },
+    {
+      "source": "Estudios.xlsx TP6B FOVHP 10 K48",
+      "km": 32.5,
+      "note": "summary"
+    },
+    {
+      "source": "Modelo ETLF SETP Popayán_V2DIC2022busesGNV.xlsx FI D51",
+      "km": 32.46,
+      "note": "infrastructure model; not independent measured distance"
+    }
   ]
 }
