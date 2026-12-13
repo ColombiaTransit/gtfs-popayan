@@ -1,0 +1,81 @@
+{
+  "status": "provisional_historical_candidate_not_approved",
+  "osm_run": 49142294561,
+  "osm_artifact": 16688386251,
+  "osm_artifact_digest": "sha256:2eb7f7f9125943974ac1635a0a2f027572f7863a4782b751b4e844c6901d9521",
+  "batch_evidence_artifact": 16687539925,
+  "route_id": "TP2BT",
+  "source": "Estudios.xlsx TP2B FOVHP 11, image9 street itinerary; batch group selection and manually checked directed OSM road nodes",
+  "expected_roundtrip_km": 37.6,
+  "directions": [
+    {
+      "direction_id": 0,
+      "anchors": [
+        9295408419,
+        5024759041,
+        5024759036,
+        5024759024,
+        5024757914,
+        804425990,
+        1220230131,
+        1220230416,
+        1220231896,
+        1220232488,
+        1220230893,
+        1220230843,
+        7786030006,
+        1482716606,
+        1482716593,
+        1482716520,
+        1482716532,
+        474090771,
+        1835785759,
+        435250749,
+        5993107231,
+        7360026735,
+        799871907,
+        11963453764,
+        12185205374,
+        4917790847,
+        5951723713
+      ]
+    },
+    {
+      "direction_id": 1,
+      "anchors": [
+        5951723713,
+        4917790848,
+        12185205374,
+        11963453764,
+        4492663536,
+        7360026736,
+        5371054537,
+        1835822100,
+        1482716535,
+        1482716520,
+        1482716593,
+        1482716606,
+        7786030006,
+        1220230843,
+        1220230893,
+        1220232488,
+        1220231896,
+        1220230416,
+        1220230131,
+        804425990,
+        5024757914,
+        5024759024,
+        5024759036,
+        5024759041,
+        9295408419
+      ]
+    }
+  ],
+  "unresolved": [
+    "Detailed itinerary ends at Atardeceres de la Pradera, not La Paz in operational summary; endpoint road proxy based on exact named locality, no verified passenger turnaround.",
+    "Added source-required Calle 25N (named Calle 25 in current OSM) junctions with Carrera 6 and Avenida Carrera 9, and Transversal 9 connection to Variante/Panamericana. Both directions now explicitly follow this corridor rather than unconstrained shortest path.",
+    "Jardines de Paz candidate is cemetery-side road, actual entry and boarding unverified.",
+    "Return uses provisional Carrera 6A at Parque Carlos Albán; Calle 1N connection differs in current road graph. Western depot roadside reference unconfirmed.",
+    "Other street-name ambiguities and current service status remain unresolved."
+  ]
+}

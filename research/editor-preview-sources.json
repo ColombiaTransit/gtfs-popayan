@@ -44,6 +44,30 @@
         "Occidente"
       ],
       "digest": "sha256:1301a2e34d66a378dfdf11c946f1c9d4f8bec024f14a6430a0e28419266f8983"
+    },
+    {
+      "route_id": "SC2M",
+      "run_id": 49143113915,
+      "artifact_id": 16688158571,
+      "artifact_name": "sc2m-historical-reconstruction",
+      "digest": "sha256:cf3934877b460947818ca4b43328c319e68ae22bdbb263100feef28a53d62f97",
+      "origin": "Matamoros",
+      "headsigns": [
+        "Lomas de Granada",
+        "Matamoros"
+      ]
+    },
+    {
+      "route_id": "TP2BT",
+      "run_id": 49143113915,
+      "artifact_id": 16687763538,
+      "artifact_name": "tp2bt-historical-reconstruction",
+      "digest": "sha256:7d01362148fe588b50552a83e1640e3357cc5d5850310751ac5382b57ca27af5",
+      "origin": "Occidente",
+      "headsigns": [
+        "Atardeceres de la Pradera",
+        "Occidente"
+      ]
     }
   ],
   "service_period": {
@@ -54,5 +78,6 @@
     "assumptions": "Illustrative historical weekday service; windows from 2015, intervals and cycle from 2022; not actual day-level dispatch records."
   },
   "stop_policy": "No official route-stop assignments available. Use explicitly non-boarding reference endpoints and OSM stop candidates within 35m of shape, all pickup/drop_off=1. No inferred Flex operation. This is an editor-only data package, not an operational GTFS.",
-  "license_note": "User authorized reuse of supplied data; source facts only, no source documents or map images republished. OSM-derived geometry and stop data attributed to OpenStreetMap contributors, ODbL 1.0."
+  "license_note": "User authorized reuse of supplied data; source facts only, no source documents or map images republished. OSM-derived geometry and stop data attributed to OpenStreetMap contributors, ODbL 1.0.",
+  "feed_version": "historical-2022-v0.2.0"
 }
