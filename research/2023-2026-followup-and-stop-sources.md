@@ -1,0 +1,12 @@
+# Follow-up evidence (2026-12-13)
+
+## Uploaded documents
+- Informe de Gestión Movilidad Futura 2020–2023, 36 PDF pages, p.13 (printed 12): 317 vehicles, SC 62 (1 buseta/61 micro), TL 113 (81/32), TT 32 (0/32), TP 110 (71/39). Phase 0 24 routes; Phase 1A 12; Phase 1B and 2 20. The plan was a transition proposal, not proof of actual service. TransCAD 9.0 used. PDF p.14: operator meetings 12–13 October 2023, final revision anticipated late October. P.35 lists ongoing need to update design with actual demand/fleet. P.9 lists stop works in comunas 1 and 9 as liquidated. No route-by-route list found.
+- Política de Gestión Documental July 2025, pp.16–17: document classification, retention schedules and annual FUID inventories are planned archival instruments. Seek public technical-series index or submit specific document request.
+- Matriz de Riesgos 2026, p.1 operations: audit confirms February 2026 financial model and cost annexes, technical/legal operator meetings, ETLF progress reporting. These are document leads, not routes. Evidence-folder permissions not checked; no private documents accessed.
+- IGAC Análisis Geográficos 38 (2007), PDF pp.12–17: emission susceptibility study, historical endpoint/length/time/service window/min-max headway tables, printed pp.27–29. Outdated for current GTFS; maps not imported. No attachments in any supplied file.
+
+## Alternative stop source
+[Plan de Manejo Ambiental – Paraderos del SETP](https://movilidadfutura.gov.co/wp-content/uploads/PMA-PARADEROS-DEL-SETP.pdf), figure 2 printed p.29/30: 45 north, 48 center, 53 south, 28 west = 174 planned stops. Section 5.3 (printed p.32) refers to Annex 1 "Paraderos priorizados". Main report covers new, replacement and demarcated stops; not proof all constructed or served by current TPC. Indexed text accessible, screenshot retrieval failed. Annex location unconfirmed. [2022 action plan monitoring](https://movilidadfutura.gov.co/wp-content/uploads/ACTAS-N%C2%B012-SEGUIMIENTO-CUARTO-TRIMESTRE-PLAN-DE-ACCION-VIGENCIA-2022.pdf) references stop contract 122 of 2021 and technical documents. [Official contracts](https://movilidadfutura.gov.co/transparencia/contratacion/) lists technology project MF-LP-001-2023. No new shapes or stops produced.
+
+SIGPOP reportedly times out for user even with Colombian VPN; park endpoint. Continue looking for Annex 1, as-built stops, and 2026 active route registry. No Moovit/Urbix data imported.
