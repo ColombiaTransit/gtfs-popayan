@@ -1,0 +1,45 @@
+name: GraphHopper street fragments
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/graphhopper-fragments.yml'
+      - 'scripts/route_street_fragments.py'
+      - 'tests/test_route_street_fragments.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  route:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.32,<3'
+      - name: Test routing safeguards
+        run: python -m unittest discover -s tests -p test_route_street_fragments.py -v
+      - name: Download exact street topology baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/ColombiaTransit/gtfs-popayan/actions/artifacts/16677417946 --jq .workflow_run.id)" = 49117995091
+          test "$(gh api repos/ColombiaTransit/gtfs-popayan/actions/artifacts/16677417946 --jq .digest)" = sha256:26d42e12ab7d5241c07db6bfd185adff509e1afbeffe44edbca1368ce1c8f1e5
+          gh run download 49117995091 --name street-topology --dir baseline
+      - name: Route historical street fragments
+        env:
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+          GRAPHHOPPER_PROFILE: ${{ vars.GRAPHHOPPER_PROFILE || 'bus' }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: python scripts/route_street_fragments.py --input baseline/street-topology.json --out build/fragments
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: popayan-historical-street-fragments
+          path: build/fragments/
+          if-no-files-found: warn
+          retention-days: 90
