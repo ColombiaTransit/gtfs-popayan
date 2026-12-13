@@ -37,13 +37,17 @@
         435250749,
         799914901,
         11963281881,
+        799871905,
         4818092049,
         9337036931,
         475296069,
         475296193,
         475284162,
         475284114
-      ]
+      ],
+      "chunk_boundary_anchor_nodes": {
+        "10": 799871905
+      }
     }
   ],
   "unresolved": [
@@ -51,6 +55,7 @@
     "Lomas endpoint Carrera 56/Calle 3; return via Carrera 57 and Calle 5 as described.",
     "SENA return uses road roundabout and Carrera 7B intersection 9337036931, eliminating 97m artificial reversals at parking/side road and wrong Calle 71AN proxy.",
     "Calle 1N crossing and Calle 18N/Carrera 9 connection follow provisional current directed roads, not verified historical connections.",
-    "No verified boarding points or current service."
+    "No verified boarding points or current service.",
+    "Run 49143014279 return chunks 9 and 10 failed at shared bridge seam, 21.2m snap. Added existing reference vertex 799871905 at chainage 9602.5m immediately before bridge and moved seam 10 to it; no path change intended."
   ]
 }
