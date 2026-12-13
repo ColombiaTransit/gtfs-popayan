@@ -45,7 +45,7 @@
         1220230370,
         1220230131,
         804425985,
-        7359880365,
+        804425992,
         9298234978,
         5024826301,
         1286979167,
@@ -63,6 +63,7 @@
     "Terminal approach and return to Calle 4 require direction-specific review: current road graph uses unlisted connectors; historical alignment and bus access unverified.",
     "La Paz turn at Carrera 4/Calle 73N provisional; no stop inferred.",
     "Pilot round 1 found a 28m immediate reversal at the Carrera 38 intermediate anchor. Shift outbound anchor to adjacent node 5025136313 so the candidate continues along Carrera 38 and Calle 6 rather than reversing; this is a topological hypothesis, not a confirmed historic street change.",
-    "Return pilot chunk 12: 56m artificial retracing removed by selecting the Carrera 38/Carrera 37A junction (5024826301). Exact historic traversal of Carrera 38 is not confirmed; candidate currently passes the junction, not the full street. Requires operator/source review."
+    "Return pilot chunk 12: 56m artificial retracing removed by selecting the Carrera 38/Carrera 37A junction (5024826301). Exact historic traversal of Carrera 38 is not confirmed; candidate currently passes the junction, not the full street. Requires operator/source review.",
+    "Return chunk 12 still included a 40m out-and-back at Carrera 31. Replaced the southern anchor 7359880365 with actual Calle 15/Carrera 31 junction 804425992, verified from OSM ways 66388719 and 66388741. This preserves the source street sequence."
   ]
 }
