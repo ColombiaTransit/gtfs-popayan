@@ -39,9 +39,18 @@ jobs:
           audit("sigpop", municipal)
           # Broad provisional bbox including nearby rural termini, not a city boundary.
           bbox = "(2.38,-76.68,2.53,-76.54)"
-          endpoint = os.environ.get("OVERPASS_URL") or "https://overpass-api.de/api/interpreter"
+          endpoint = os.environ.get("OVERPASS_URL", "").rstrip("/")
+          if endpoint and not endpoint.endswith("/interpreter"):
+              endpoint += "/interpreter"
           def osm(selector):
-              data = fetch(endpoint, {"data": "[out:json][timeout:60];" + selector + ";out count;"})
+              if not endpoint:
+                  raise RuntimeError("Private OVERPASS_URL not configured")
+              query = "[out:json][timeout:60];" + selector + ";out count;"
+              req = urllib.request.Request(endpoint, data=urllib.parse.urlencode({"data": query}).encode(), headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded"})
+              with urllib.request.urlopen(req, timeout=90) as response:
+                  data = json.load(response)
+              if data.get("remark") or "error" in data:
+                  raise RuntimeError(str(data.get("remark", data.get("error"))))
               counts = [e["tags"] for e in data["elements"] if e["type"] == "count"]
               if not counts:
                   raise RuntimeError("Missing count result")
