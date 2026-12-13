@@ -20,7 +20,7 @@
         1835785759,
         435250749,
         475315796,
-        799914901,
+        4814641292,
         9369839550,
         1844140657,
         4818092049,
@@ -42,8 +42,7 @@
         4818092049,
         1844140655,
         9369839550,
-        2103407288,
-        2464760795,
+        5371054537,
         429541197,
         1835822100,
         474090771,
@@ -74,7 +73,8 @@
     "Calle 4/Calle 5 connection named Carrera 43, alternate name Carrera 42B, instead of source Carrera 43B. Verify.",
     "Calle 73I Norte identified in OSM; Carrera 2 junction used as provisional common turnaround.",
     "Candidate roundtrip approximately 35.3 km versus survey 32.5 km; do not approve based on geometric checks alone.",
-    "Round 2: removed the dead-end intermediate anchor 2103407285 after directed OSM analysis showed an exact 79.6m out-and-back along way 833947675. Retains the 191.2m Carrera 6A passage to its Calle 18A junction; exact historical Carrera 6A corridor remains unverified. Reference reduction about 159.2m, not a target-distance adjustment. No other anchors changed."
+    "Round 2: removed the dead-end intermediate anchor 2103407285 after directed OSM analysis showed an exact 79.6m out-and-back along way 833947675. Retains the 191.2m Carrera 6A passage to its Calle 18A junction; exact historical Carrera 6A corridor remains unverified. Reference reduction about 159.2m, not a target-distance adjustment. No other anchors changed.",
+    "Round 3: TL4BT research independently located Parque Carlos Albán (OSM monument 5899417347) and official PMA Tramo 1 / Tramo 5 historical Carrera 6A western carriageway, Calle 7N. Replace outbound erroneous park proxy with nearby road node 4814641292, and return Calle 18A detour with park-side southbound node 5371054537; omit unrelated Calle 1N proxy 2464760795 but retain Carrera 4/Calle 1 node 429541197. Exact historical Calle 1N crossing remains unverified. No other anchors changed. This supersedes earlier park/Carrera 6A hypotheses, not current service certification."
   ],
   "distance_evidence": [
     {
@@ -95,6 +95,20 @@
       "source": "Modelo ETLF SETP Popayán_V2DIC2022busesGNV.xlsx FI D51",
       "km": 32.46,
       "note": "infrastructure model; not independent measured distance"
+    }
+  ],
+  "evidence_links": [
+    {
+      "url": "https://movilidadfutura.gov.co/wp-content/uploads/PMA-TRAMO-1-NUEVO.pdf#page=19",
+      "note": "Historic Carrera 6A western carriageway and Calle 7N at Parque Carlos Albán."
+    },
+    {
+      "url": "https://movilidadfutura.gov.co/wp-content/uploads/PMA-TRAMO-5-MOVILIDAD-FUTURA-SAS.pdf#page=42",
+      "note": "Calle 7N between Carrera 4 and 6 near Carlos Albán."
+    },
+    {
+      "url": "https://mapcarta.com/es/N5899417347",
+      "note": "OSM monument identifies park; routed via road nodes, not monument."
     }
   ]
 }
