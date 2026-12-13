@@ -7,6 +7,9 @@ import collections, csv, json, math, re, unicodedata
 from pathlib import Path
 import networkx as nx
 from scipy.spatial import cKDTree
+from scipy.sparse import csr_matrix
+from scipy.sparse.csgraph import dijkstra
+import numpy as np
 from reconstruct_route_candidate import build_graph, distance, project
 
 def norm(s):
@@ -42,6 +45,27 @@ def main():
             keys.update(road(n) for n in tags.get(field,"").split(";"))
         keys.discard(None);way_names[w["id"]]=keys
         for key in keys:named[key].update(n for n in w["nodes"] if n in graph)
+    node_index={n:i for i,n in enumerate(nodes)}
+    edge_list=list(graph.edges(data=True))
+    edge_from=np.array([node_index[a] for a,b,e in edge_list])
+    edge_to=np.array([node_index[b] for a,b,e in edge_list])
+    edge_m=np.array([e["weight"] for a,b,e in edge_list])
+    edge_names=[way_names[e["way"]] for a,b,e in edge_list]
+    matrices={}
+    def cost_matrix(keys):
+        k=tuple(sorted(keys))
+        if k not in matrices:
+            weights=edge_m.copy()
+            if keys:
+                factor=1.5 if len(keys)==1 else .2
+                off=np.array([not bool(names&keys) for names in edge_names])
+                weights+=edge_m*off*factor
+            # Explicit directed edges; do not infer reverse access.
+            matrices[k]=csr_matrix((weights,(edge_from,edge_to)),shape=(len(nodes),len(nodes)))
+            if len(matrices)>64:
+                first=next(iter(matrices))
+                if first!=k:del matrices[first]
+        return matrices[k]
     # Road-side reference hypotheses previously reviewed for the same corridors.
     fixed={
       "despacho principal translibertad":[3009458679,3009458640],
@@ -117,16 +141,27 @@ def main():
         for prev,cur in zip(rows,rows[1:]):
             next_states={}
             keys={road(s) for i,s in enumerate(seq) if prev[0]<i<cur[0]}-{None}
-            for start,(cost,chain,paths) in states.items():
-                lengths,paths_by=nx.single_source_dijkstra(graph,start,cutoff=14000,weight="weight")
-                for dest in cur[2]:
-                    if dest not in lengths:continue
-                    path=paths_by[dest];length=lengths[dest]
-                    edges=[graph[a][b] for a,b in zip(path,path[1:])]
-                    off=sum(e["weight"] for e in edges if keys and not (way_names[e["way"]]&keys))
-                    val=cost+length+(off*1.5 if len(keys)==1 else off*.2)
-                    if dest not in next_states or val<next_states[dest][0]:
-                        next_states[dest]=(val,chain+[dest],paths+[path])
+            starts=list(states)
+            matrix=cost_matrix(keys)
+            dist,pred=dijkstra(matrix,directed=True,indices=[node_index[n] for n in starts],limit=35000,return_predecessors=True)
+            for dest in cur[2]:
+                di=node_index[dest]
+                best=None
+                for j,start in enumerate(starts):
+                    val=states[start][0]+dist[j,di]
+                    if not math.isfinite(val) or (best is not None and val>=best[0]):continue
+                    p=[di];cursor=di
+                    while cursor!=node_index[start]:
+                        cursor=int(pred[j,cursor])
+                        if cursor<0 or len(p)>len(nodes):break
+                        p.append(cursor)
+                    if cursor!=node_index[start]:continue
+                    path=[nodes[i] for i in reversed(p)]
+                    length=sum(graph[a][b]["weight"] for a,b in zip(path,path[1:]))
+                    if length>14000:continue
+                    cost,chain,paths=states[start]
+                    best=(float(val),chain+[dest],paths+[path])
+                if best is not None:next_states[dest]=best
             if not next_states:return None,{"reason":"disconnected_candidate_groups","unresolved":missing,"groups":len(rows),"failed_group":cur[1]}
             states=next_states
         _,chain,paths=min(states.values(),key=lambda x:x[0])
@@ -146,7 +181,8 @@ def main():
                 cur.append(max(cur[-1],prev[i],prev[i-1]+int(key in keys)))
             prev=cur
         coverage=prev[-1]/max(1,len(road_seq))
-        repeats=sum(graph[a][b]["weight"] for a,b in zip(path,path[1:]) if (b,a) in set(zip(path,path[1:])))
+        edge_pairs=set(zip(path,path[1:]))
+        repeats=sum(graph[a][b]["weight"] for a,b in zip(path,path[1:]) if (b,a) in edge_pairs)
         return {"anchors":chain,"coordinates":[coords[n] for n in path]}, {"length_m":round(length,1),"named_street_order_coverage":round(coverage,3),"reversed_edge_m":round(repeats,1),"groups":len(rows),"unresolved":missing,"group_selection":[{"label":r[1],"kind":r[3],"candidates":len(r[2]),"node":n} for r,n in zip(rows,chain)]}
     manual={p.stem.split("-")[0].upper() for p in Path("research").glob("*-anchors.json")}
     ops={r["route_id"]:r for r in csv.DictReader(open("research/field-studies-2022.csv"))}
