@@ -46,7 +46,7 @@ def main():
         assert set(features)=={0,1}
         if agency not in {x["agency_id"] for x in rows["agency"]}:
             rows["agency"].append(dict(agency_id=agency,agency_name=AGENCIES[agency]+" (referencia histórica)",agency_url=REPO,agency_timezone="America/Bogota",agency_lang="es"))
-        rows["routes"].append(dict(route_id=rid,agency_id=agency,route_short_name=rid,route_long_name="Occidente – "+a["headsigns"][0],route_type=3,route_desc="Reconstrucción histórica 2022 para edición. Trazado candidato; horarios estimados; sin paradas ni servicio vigente verificados. No usar para viajar.",route_url=REPO))
+        rows["routes"].append(dict(route_id=rid,agency_id=agency,route_short_name=rid,route_long_name=a.get("origin","Occidente")+" – "+a["headsigns"][0],route_type=3,route_desc="Reconstrucción histórica 2022 para edición. Trazado candidato; horarios estimados; sin paradas ni servicio vigente verificados. No usar para viajar.",route_url=REPO))
         refs={x["direction_id"]:x for x in report["directions"]}
         cycle=float(ops[rid]["cycle_min"])*60
         headway=round(float(ops[rid]["interval_min_summary"])*60)
@@ -96,9 +96,10 @@ def main():
             rows["frequencies"].append(dict(trip_id=trip_id,start_time=window["dispatch_start"]+":00",end_time=window["dispatch_end"]+":00",headway_secs=headway,exact_times=0))
             qa_row["directions"].append({"direction_id":di,"shape_length_m":round(line.length,1),"estimated_trip_secs":dur,"reference_points":2,"osm_stop_candidates":len(retained)-2})
         qa.append(qa_row)
-    rows["feed_info"].append(dict(feed_publisher_name="ColombiaTransit — histórico, solo edición",feed_publisher_url=REPO,feed_lang="es",feed_start_date=start,feed_end_date=end,feed_version="historical-2022-v0.1.0"))
+    rows["feed_info"].append(dict(feed_publisher_name="ColombiaTransit — histórico, solo edición",feed_publisher_url=REPO,feed_lang="es",feed_start_date=start,feed_end_date=end,feed_version=conf.get("feed_version","historical-2022-v0.1.0")))
     counts={k:len(v) for k,v in rows.items()}
-    assert counts["routes"]==4 and counts["trips"]==8 and counts["stop_times"]>=16
+    n=len(conf["route_artifacts"])
+    assert counts["routes"]==n and counts["trips"]==2*n and counts["stop_times"]>=4*n
     assert all(x["pickup_type"]==1 and x["drop_off_type"]==1 for x in rows["stop_times"])
     out=ROOT/"gtfs-popayan-historical-editor.zip"
     with zipfile.ZipFile(out,"w",compression=zipfile.ZIP_DEFLATED) as z:
