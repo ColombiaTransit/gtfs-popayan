@@ -1,0 +1,49 @@
+name: SC2M and TP2BT reviewed candidates
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/reviewed-expansion.yml'
+      - 'research/sc2m-anchors.json'
+      - 'research/tp2bt-anchors.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  route:
+    strategy:
+      fail-fast: false
+      matrix:
+        route: [sc2m, tp2bt]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'networkx>=3,<4' 'shapely>=2,<3' 'requests>=2.32,<3'
+      - name: Test ordered passage safeguards
+        run: python -m unittest discover -s tests -p test_route_candidate_order.py -v
+      - name: Download pinned corridor artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/ColombiaTransit/gtfs-popayan/actions/artifacts/16688386251 --jq .workflow_run.id)" = 49142294561
+          test "$(gh api repos/ColombiaTransit/gtfs-popayan/actions/artifacts/16688386251 --jq .digest)" = sha256:2eb7f7f9125943974ac1635a0a2f027572f7863a4782b751b4e844c6901d9521
+          gh run download 49142294561 --name popayan-research-osm --dir baseline
+      - name: Reconstruct and check both directions
+        env:
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+          GRAPHHOPPER_PROFILE: ${{ vars.GRAPHHOPPER_PROFILE || 'bus' }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: python scripts/reconstruct_route_candidate.py --osm baseline/roads.json --config research/${{ matrix.route }}-anchors.json --out build/${{ matrix.route }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.route }}-historical-reconstruction
+          path: build/${{ matrix.route }}/
+          if-no-files-found: warn
+          retention-days: 90
