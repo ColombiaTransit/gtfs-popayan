@@ -1,0 +1,29 @@
+{
+  "route_id": "TT3M",
+  "source": "https://rapidotambo.com.co/urbano/",
+  "source_checked": "2026-12-13",
+  "status": "operator_published_undated_not_verified",
+  "operator_route_number": "3",
+  "outbound": {
+    "origin": "Lomas de Granada",
+    "destination": "La Primavera",
+    "selected_landmarks": [
+      "Galería Las Palmas",
+      "Hospital Susana López",
+      "La Arboleda",
+      "El Uvo"
+    ]
+  },
+  "return": {
+    "origin": "Vereda Punta Larga",
+    "last_published_location": "Retiro Alto",
+    "selected_landmarks": [
+      "La Esperanza",
+      "La Primavera",
+      "Hospital San José",
+      "Avenida Vásquez Cobo"
+    ],
+    "incomplete": true
+  },
+  "notes": "Outbound end and return start differ; return description stops before western terminus. Do not invent missing connector or assume vehicle class/current activity."
+}
