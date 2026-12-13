@@ -2,7 +2,7 @@ name: Historical editor GTFS
 on:
   workflow_dispatch:
   push:
-    branches: [main, historical-gtfs-build]
+    branches: [main, historical-gtfs-build, candidate-expansion]
     paths:
       - '.github/workflows/historical-gtfs.yml'
       - 'scripts/build_editor_gtfs.py'
@@ -82,7 +82,7 @@ jobs:
           cat > build/READ-ME-FIRST.txt <<'EOF'
           POPAYAN TPC - HISTORICAL EDITOR PREVIEW (2022)
           NOT FOR PASSENGER NAVIGATION. NOT AN OFFICIAL OR CURRENT FEED.
-          This partial archive contains four historical route candidates.
+          This partial archive contains six historical route candidates.
           All stops are non-boarding references or unverified OSM associations.
           Historical example dates are April-June 2022, weekdays only.
           Intervals and cycle times derive from 2022 field studies; windows
@@ -161,11 +161,12 @@ jobs:
           r=json.loads(Path("release/build/editor-feed-report.json").read_text())
           c=json.loads(Path("release/build/validator-counts.json").read_text())
           assert not c.get("ERROR") and r["actual_boarding_assignments_verified"]==0
-          assert r["counts"]["routes"]==4 and r["service_period"]==["20220401","20220630"]
+          assert r["counts"]["routes"]==6 and r["service_period"]==["20220401","20220630"]
+          assert r["source_notes"]["feed_version"]=="historical-2022-v0.2.0"
           assert hashlib.sha256(Path("release/build/gtfs-popayan-historical-editor.zip").read_bytes()).hexdigest()==r["sha256"]
           PY
-          if gh release view historical-2022-v0.1.0 --repo ColombiaTransit/gtfs-popayan >/dev/null 2>&1; then
+          if gh release view historical-2022-v0.2.0 --repo ColombiaTransit/gtfs-popayan >/dev/null 2>&1; then
             echo "Historical release already exists; no asset overwrite."
             exit 0
           fi
-          gh release create historical-2022-v0.1.0 --repo ColombiaTransit/gtfs-popayan --target "$GITHUB_SHA" --prerelease --latest=false --title "Popayán TPC — historical editor preview 2022 (partial)" --notes-file release/build/READ-ME-FIRST.txt release/build/gtfs-popayan-historical-editor.zip release/build/editor-feed-report.json release/build/validator-counts.json release/build/validation/report.json release/build/READ-ME-FIRST.txt batch/batch-report.json batch/batch-candidates.geojson
+          gh release create historical-2022-v0.2.0 --repo ColombiaTransit/gtfs-popayan --target "$GITHUB_SHA" --prerelease --latest=false --title "Popayán TPC — historical editor preview 2022 (partial)" --notes-file release/build/READ-ME-FIRST.txt release/build/gtfs-popayan-historical-editor.zip release/build/editor-feed-report.json release/build/validator-counts.json release/build/validation/report.json release/build/READ-ME-FIRST.txt batch/batch-report.json batch/batch-candidates.geojson
