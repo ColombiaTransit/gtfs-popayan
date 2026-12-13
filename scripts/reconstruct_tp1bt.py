@@ -39,6 +39,39 @@ def build_graph(osm):
             elif t.get("oneway")=="-1": graph.add_edge(b,a,**edge)
     return graph,coords
 
+def ordered_passage(line, points, tolerance=25):
+    """Check earliest feasible passage through each tolerance disc, in order.
+    Unlike global nearest projection this supports repeated road sections.
+    """
+    coords=list(line.coords)
+    cursor=0.0
+    segments=[]
+    for a,b in zip(coords,coords[1:]):
+        length=math.dist(a,b)
+        if length>0:
+            segments.append((cursor,cursor+length,a,b))
+            cursor+=length
+    cursor=0.0
+    for p in points:
+        found=None
+        for start,end,a,b in segments:
+            if end<cursor: continue
+            length=end-start
+            dx,dy=b[0]-a[0],b[1]-a[1]
+            x,y=p.x-a[0],p.y-a[1]
+            along=(x*dx+y*dy)/length
+            perp2=max(0.0,x*x+y*y-along*along)
+            if perp2>tolerance*tolerance: continue
+            delta=math.sqrt(max(0.0,tolerance*tolerance-perp2))
+            lo=max(cursor,start,start+along-delta)
+            hi=min(end,start+along+delta)
+            if lo<=hi+1e-8:
+                found=lo
+                break
+        if found is None: return False
+        cursor=found
+    return True
+
 def route_piece(session,url,profile,reference,required_chainages=()):
     steps=max(1,math.ceil(reference.length/75))
     positions=sorted({0.0,reference.length,*[reference.length*i/steps for i in range(1,steps)],*required_chainages})
@@ -58,8 +91,7 @@ def route_piece(session,url,profile,reference,required_chainages=()):
         ratio=line.length/reference.length
         snap=max(Point(line.coords[0]).distance(checks[0]),Point(line.coords[-1]).distance(checks[-1]))
         haus=reference.hausdorff_distance(line)
-        chain=[line.project(p) for p in checks]
-        ordered=all(b+10>=a for a,b in zip(chain,chain[1:]))
+        ordered=ordered_passage(line,checks)
         via=max(p.distance(line) for p in checks)
         seconds=float(p["time"])/1000
         ok=0.85<=ratio<=1.18 and snap<=20 and haus<=35 and via<=25 and ordered and math.isfinite(seconds) and seconds>0
@@ -127,7 +159,9 @@ def main():
             # Loops may repeat a location; use reference chunk order instead of nearest global projection.
             whole_haus=actual.hausdorff_distance(ref)
             row.update(max_anchor_m=round(anchor_distance,1),hausdorff_m=round(whole_haus,1),whole_candidate_m=round(actual.length,1))
-            if anchor_distance<=25 and whole_haus<=35 and .85<=actual.length/ref.length<=1.18:
+            ordered_anchors=ordered_passage(actual,anchor_points)
+            row['ordered_anchors']=ordered_anchors
+            if anchor_distance<=25 and whole_haus<=35 and .85<=actual.length/ref.length<=1.18 and ordered_anchors:
                 row.update(complete=True,routed_m=round(actual.length,1),drive_seconds=round(sum(x["seconds"] for x in qa)),max_anchor_m=round(anchor_distance,1),hausdorff_m=round(whole_haus,1))
                 routed.append(feature(config["route_id"],di,merged,status="graphhopper_historical_candidate",length_m=row["routed_m"],drive_seconds=row["drive_seconds"]))
         results.append(row)
