@@ -1,0 +1,79 @@
+{
+  "route_id": "TP6BT",
+  "source": "Estudios.xlsx, TP6B FOVHP 10, original street description image46 and route map image37; 2022 survey",
+  "status": "provisional_historical_candidate_not_approved",
+  "expected_roundtrip_km": 32.5,
+  "osm_run": 49119174510,
+  "osm_artifact": 16678576201,
+  "directions": [
+    {
+      "direction_id": 0,
+      "anchors": [
+        9295408419,
+        11870104006,
+        1285572689,
+        4452541168,
+        11963391368,
+        7887257054,
+        5948961448,
+        474090771,
+        1835785759,
+        435250749,
+        475315796,
+        799914901,
+        9369839550,
+        1844140657,
+        4818092049,
+        9337036931,
+        475296087,
+        475284159,
+        475284132,
+        475284098
+      ]
+    },
+    {
+      "direction_id": 1,
+      "anchors": [
+        475284098,
+        475284114,
+        475284159,
+        475296196,
+        475296100,
+        4818092049,
+        1844140655,
+        9369839550,
+        2103407288,
+        2103407285,
+        2464760795,
+        429541197,
+        1835822100,
+        474090771,
+        6498819083,
+        474090784,
+        474090788,
+        475315852,
+        6384026515,
+        655411450,
+        3558893016,
+        11870104006,
+        1285572689,
+        4452517598,
+        11870104003,
+        9295408419
+      ]
+    }
+  ],
+  "unresolved": [
+    "Depot access reused from TP1BT, not confirmed boarding point.",
+    "Maria Occidente: Carrera 41/Calle 2 corridor matches itinerary, exact frontage not verified.",
+    "Calle 5 corridor has current OSM segments named Calle 9; verify historical names.",
+    "Chirimia approach uses Calle 4 and connector due current directed graph; source says Carrera 17.",
+    "Outbound Calle 1N/Parque Carlos Alban: current graph routes via Calle 1, Carrera 2, Calle 2, Carrera 5 and connector; not a verified historical alignment.",
+    "Calle 47N appears as short side road rather than through link; anchor at Carrera 6 junction; actual bridge connection not resolved.",
+    "Return Carrera 6A: provisional local anchors near Calle 18A; current graph differs from historical connection to Calle 1N, with a possible reversal.",
+    "Calle 2 to Calle 4 on return uses Carrera 42 rather than Carrera 41; unresolved.",
+    "Calle 4/Calle 5 connection named Carrera 43, alternate name Carrera 42B, instead of source Carrera 43B. Verify.",
+    "Calle 73I Norte identified in OSM; Carrera 2 junction used as provisional common turnaround.",
+    "Candidate roundtrip approximately 35.3 km versus survey 32.5 km; do not approve based on geometric checks alone."
+  ]
+}
