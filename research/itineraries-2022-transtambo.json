@@ -1,0 +1,221 @@
+{
+  "source": "User supplied Estudios.xlsx, 2022 field studies; street descriptions only, no basemap copied; reuse pending",
+  "routes": [
+    {
+      "route_id": "TT1M",
+      "source_code": "TT1M",
+      "source": "Estudios.xlsx/xl/media/image35.png",
+      "status": "historical_2022_unverified_current",
+      "directions": [
+        {
+          "direction_id": 0,
+          "waypoints": [
+            "Cra 12 (Plaza de mercado Bello Horizonte)",
+            "Calle 67N",
+            "Cra 10A",
+            "Calle 65N",
+            "Puente Seco",
+            "Calle 65N",
+            "Calle 66N (Vereda Gonzales)",
+            "Cra 5",
+            "Cra 5A",
+            "Calle 47N (Puente)",
+            "Cra 6",
+            "Cra 6A",
+            "Glorieta el Paso",
+            "Calle 1N",
+            "Cra 9",
+            "Calle 7",
+            "Cra 7",
+            "Calle 13",
+            "Glorieta La Chirimía",
+            "Cra 17",
+            "Calle 5",
+            "Cra 16",
+            "Calle 4",
+            "Cra 23 (Cementerio)",
+            "Calle 5",
+            "Cra 56 (Lomas de Granada)",
+            "Calle 3",
+            "Cra 57",
+            "Vereda Cajete",
+            "Vereda Cajamarca"
+          ]
+        },
+        {
+          "direction_id": 1,
+          "waypoints": [
+            "Vereda Cajamarca",
+            "Vereda Cajete",
+            "Calle 5",
+            "Cra 57",
+            "Calle 3",
+            "Cra 57",
+            "Calle 5",
+            "Cra 17",
+            "Glorieta de la Chirimía",
+            "Calle 13",
+            "Cra 8",
+            "Glorieta El Paso",
+            "Calle 2N",
+            "Cra 6",
+            "Calle 48N (Puente)",
+            "Cra 5A",
+            "Cra 5",
+            "Calle 66N (Vereda Gonzales)",
+            "Calle 65N",
+            "Puente Seco",
+            "Calle 65N",
+            "Cra 10A (Bello Horizonte)",
+            "Calle 67N",
+            "Cra 12 (Plaza de mercado Bello Horizonte)"
+          ]
+        }
+      ],
+      "notes": "Workbook summary endpoints differ. Operator website corroborates Cajete/Cajamarca and González corridor."
+    },
+    {
+      "route_id": "TT4M",
+      "source_code": "TT4M",
+      "source": "Estudios.xlsx/xl/media/image44.png",
+      "status": "historical_2022_unverified_current",
+      "directions": [
+        {
+          "direction_id": 0,
+          "waypoints": [
+            "Vereda las Guacas",
+            "Vereda los Llanos",
+            "Penitenciaría San Isidro",
+            "Unicauca Sede las Guacas",
+            "Calle 69N",
+            "Cra 2A",
+            "Calle 71N",
+            "Cra 4",
+            "Calle 70BN (La Paz)",
+            "Calle 71N",
+            "SENA",
+            "Cra 9",
+            "Calle 51N",
+            "Calle 47N (Puente)",
+            "Cra 6",
+            "Cra 6A",
+            "Glorieta el Paso",
+            "Calle 1N",
+            "Cra 9",
+            "Calle 6",
+            "Cra 14",
+            "Calle 4",
+            "Cementerio",
+            "Cra 23 (Tomás Cipriano de Mosquera)",
+            "Calle 12",
+            "Cra 27A",
+            "Calle 14",
+            "Calle 15 (El Mirador)",
+            "Cra 31",
+            "Calle 9",
+            "Cra 38",
+            "Cra 37",
+            "Variante",
+            "Calle 5",
+            "Brisas de Pubenza"
+          ]
+        },
+        {
+          "direction_id": 1,
+          "waypoints": [
+            "Brisas de Pubenza",
+            "Variante",
+            "Cra 37",
+            "Calle 9",
+            "Cra 31",
+            "Calle 15 (El Mirador)",
+            "Calle 14",
+            "Cra 27A",
+            "Calle 12",
+            "Cra 23 (Tomás Cipriano de Mosquera)",
+            "Calle 5",
+            "Cra 8",
+            "Glorieta el Paso",
+            "Calle 2N",
+            "Cra 6",
+            "Calle 47N (Puente)",
+            "Calle 51N",
+            "Cra 9",
+            "SENA",
+            "Cl71N",
+            "Cra 7B",
+            "Calle 69N",
+            "Unicauca Sede las Guacas",
+            "Penitenciaría San Isidro",
+            "Vereda Los Llanos",
+            "Vereda las Guacas"
+          ]
+        }
+      ],
+      "notes": "Operator website names Las Palmas instead of Brisas de Pubenza; verify extent."
+    },
+    {
+      "route_id": "TT6M",
+      "source_code": "TT6M",
+      "source": "Estudios.xlsx/xl/media/image42.png",
+      "status": "historical_2022_unverified_current",
+      "directions": [
+        {
+          "direction_id": 0,
+          "waypoints": [
+            "Vereda los Llanos",
+            "Unicauca Sede las Guacas",
+            "Calle 69N",
+            "Cra 2A",
+            "Calle 71N",
+            "Cra 4",
+            "Calle 70BN (La Paz)",
+            "Calle 71N",
+            "SENA",
+            "Cra 9",
+            "Terminal de Transportes",
+            "Cra 17",
+            "Calle 4",
+            "Cra 23 (Cementerio)",
+            "Calle 5",
+            "Cra 56 (Lomas de Granada)",
+            "Calle 3",
+            "Cra 57",
+            "Calle 5",
+            "Vereda Cajete",
+            "Vereda Cajamarca"
+          ]
+        },
+        {
+          "direction_id": 1,
+          "waypoints": [
+            "Vereda Cajamarca",
+            "Vereda Cajete",
+            "Cra 57 (Lomas de Granada)",
+            "Calle 3 con Cra 56",
+            "Calle 3",
+            "Cra 57",
+            "Calle 5",
+            "Cra 17",
+            "Terminal de Transporte",
+            "Cra 9",
+            "SENA",
+            "Calle 71N",
+            "Cra 7B",
+            "Calle 69N",
+            "Unicauca sede las Guacas",
+            "Penitenciaría San Isidro",
+            "Vereda Los Llanos"
+          ]
+        }
+      ],
+      "notes": "Operator website says El Charco to Las Guacas; historical itinerary not assumed current."
+    }
+  ],
+  "additional_candidate": {
+    "route_id": "TT3M",
+    "source": "https://rapidotambo.com.co/urbano/",
+    "status": "operator_published_undated_not_in_field_study",
+    "notes": "Separate operator evidence; do not infer active 2026 solely from count."
+  }
+}
