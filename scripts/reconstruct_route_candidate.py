@@ -138,8 +138,17 @@ def main():
         refs.append(feature(config["route_id"],di,list(ref.coords),status="osm_reference_hypothesis",length_m=round(ref.length,1)))
         # Every reference chunk is checked. Keep individual valid fragments even when a full direction fails.
         count=math.ceil(ref.length/1000); pieces=[];qa=[]
+        boundaries=[ref.length*i/count for i in range(count+1)]
+        overrides=d.get('chunk_boundary_anchor_nodes',{})
+        for key,node in overrides.items():
+            idx=int(key)
+            if not 0<idx<count or anchors.count(node)!=1:
+                raise ValueError('Invalid chunk boundary anchor override')
+            boundaries[idx]=anchor_chainages[anchors.index(node)]
+        if any(b<=a or b-a>1250 for a,b in zip(boundaries,boundaries[1:])):
+            raise ValueError('Invalid chunk boundaries or excessive chunk length')
         for i in range(count):
-            lo,hi=ref.length*i/count,ref.length*(i+1)/count
+            lo,hi=boundaries[i],boundaries[i+1]
             part=substring(ref,lo,hi)
             required=[v-lo for v in anchor_chainages if lo+0.01<v<hi-0.01]
             line,result=route_piece(session,url,profile,part,required)
@@ -154,7 +163,7 @@ def main():
                 c=list(line.coords)
                 if merged and math.dist(merged[-1],c[0])>5:complete=False;break
                 merged.extend(c if not merged or merged[-1]!=c[0] else c[1:])
-        row={"direction_id":di,"reference_m":round(ref.length,1),"chunks":count,"accepted_chunks":len(pieces),"complete":False,"legs":legs,"qa":qa}
+        row={"direction_id":di,"reference_m":round(ref.length,1),"chunks":count,"chunk_boundary_anchor_nodes":overrides,"accepted_chunks":len(pieces),"complete":False,"legs":legs,"qa":qa}
         if complete:
             actual=LineString(merged)
             # Check all original anchor points in traversal order on the whole candidate.
