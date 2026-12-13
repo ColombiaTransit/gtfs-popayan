@@ -11,7 +11,7 @@
       "anchors": [
         9295408419,
         11963391368,
-        5025100897,
+        5025136313,
         1286979254,
         9298234978,
         804425992,
@@ -61,6 +61,7 @@
     "Calle 9 to El Mirador connector via Carrera 31 inferred from return sequence and road connectivity.",
     "Carrera 27A/Calle 12 portion named Carrera 23 with alternate names in OSM; road naming discrepancy.",
     "Terminal approach and return to Calle 4 require direction-specific review: current road graph uses unlisted connectors; historical alignment and bus access unverified.",
-    "La Paz turn at Carrera 4/Calle 73N provisional; no stop inferred."
+    "La Paz turn at Carrera 4/Calle 73N provisional; no stop inferred.",
+    "Pilot round 1 found a 28m immediate reversal at the Carrera 38 intermediate anchor. Shift outbound anchor to adjacent node 5025136313 so the candidate continues along Carrera 38 and Calle 6 rather than reversing; this is a topological hypothesis, not a confirmed historic street change."
   ]
 }
