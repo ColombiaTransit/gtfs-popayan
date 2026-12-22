@@ -1,0 +1,25 @@
+route_id,agency_id,short_name,name,color
+sc1m,sotracauca,1,Matamoros - La Chirimía,C62828
+sc2m,sotracauca,2,Matamoros - Lomas de Granada,C62828
+sc7m,sotracauca,7,Los Tendidos - San Millán,C62828
+sc8m,sotracauca,8,Figueroa - San Francisco,C62828
+sc9m,sotracauca,9,Los Tendidos - Lame,C62828
+tl1bt,translibertad,1,Sede Translibertad - Penitenciaría San Isidro,2E7D32
+tl2bt,translibertad,2,Sede Translibertad - Bello Horizonte,2E7D32
+tl3bt,translibertad,3,Sede Translibertad - Terraplaza,2E7D32
+tl4bt,translibertad,4,Sede Translibertad - Megacolegio,2E7D32
+tl7bt,translibertad,7,Lomas de Comfacauca - Bello Horizonte,2E7D32
+tl1m,translibertad,1M,Lomas de Granada - Bello Horizonte,2E7D32
+tl3m,translibertad,3M,Lomas de Granada - Bello Horizonte,2E7D32
+tl5m,translibertad,5M,Lomas de Comfacauca - Bello Horizonte,2E7D32
+tp1bt,transpubenza,1,Sede Transpubenza - La Paz,1565C0
+tp2bt,transpubenza,2,Sede Transpubenza - Atardeceres de la Pradera,1565C0
+tp6bt,transpubenza,6,Sede Transpubenza - Matamoros,1565C0
+tp8bt,transpubenza,8,Sede Transpubenza - Terraplaza,1565C0
+tp5m,transpubenza,5M,Matamoros - Los Sauces,1565C0
+tp8m,transpubenza,8M,Los Dos Brazos - Complejo Deportivo,1565C0
+tp9m,transpubenza,9M,Los Naranjos - Río Blanco,1565C0
+tp10m,transpubenza,10M,Lomas de Granada - Atardeceres de la Pradera,1565C0
+tt1m,transtambo,1,Bello Horizonte - Cajamarca,EF8F00
+tt4m,transtambo,4,Las Guacas - Brisas de Pubenza,EF8F00
+tt6m,transtambo,6,Los Llanos - Cajamarca,EF8F00
