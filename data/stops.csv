@@ -1,0 +1,755 @@
+stop_id,stop_name,lat,lon,source
+e-atardeceres-de-la-pradera-1,Atardeceres de la Pradera,2.507673,-76.582615,estimated
+e-bello-horizonte-1,Bello Horizonte,2.484850,-76.562400,estimated
+e-bello-horizonte-2,Bello Horizonte,2.484995,-76.566862,estimated
+e-bello-horizonte-3,Bello Horizonte,2.486411,-76.563031,estimated
+e-bello-horizonte-4,Bello Horizonte,2.486498,-76.563569,estimated
+e-bello-horizonte-5,Bello Horizonte,2.484606,-76.561617,estimated
+e-bello-horizonte-6,Bello Horizonte,2.484035,-76.568680,estimated
+e-brisas-de-pubenza-1,Brisas de Pubenza,2.454930,-76.639474,estimated
+e-cajamarca-1,Cajamarca,2.479825,-76.682834,estimated
+e-cajamarca-2,Cajamarca,2.481511,-76.685962,estimated
+e-calle-1-con-carrera-8-1,Calle 1 con Carrera 8,2.444987,-76.606521,estimated
+e-calle-1-con-carrera-9-1,Calle 1 con Carrera 9,2.446140,-76.607120,estimated
+e-calle-10-con-calle-9c-1,Calle 10 con Calle 9C,2.444092,-76.623307,estimated
+e-calle-10-con-carrera-34-1,Calle 10 con Carrera 34,2.447925,-76.630551,estimated
+e-calle-10-con-carrera-36d-1,Calle 10 con Carrera 36D,2.450793,-76.632295,estimated
+e-calle-10-con-carrera-6-1,Calle 10 con Carrera 6,2.437079,-76.607461,estimated
+e-calle-11-con-calle-10-1,Calle 11 con Calle 10,2.439742,-76.621743,estimated
+e-calle-12-con-calle-16-1,Calle 12 con Calle 16,2.431047,-76.603038,estimated
+e-calle-12-con-calle-16-2,Calle 12 con Calle 16,2.431265,-76.603213,estimated
+e-calle-12-con-carrera-2a-este-2,Calle 12 con Carrera 2A Este,2.432939,-76.603514,estimated
+e-calle-13-con-calle-12-2,Calle 13 con Calle 12,2.433330,-76.603764,estimated
+e-calle-13-con-calle-13a-1,Calle 13 con Calle 13A,2.433255,-76.601094,estimated
+e-calle-13-con-carrera-10-1,Calle 13 con Carrera 10,2.435584,-76.612558,estimated
+e-calle-13-con-carrera-11-1,Calle 13 con Carrera 11,2.435871,-76.612713,estimated
+e-calle-13-con-carrera-11a-1,Calle 13 con Carrera 11A,2.435955,-76.613550,estimated
+e-calle-13-con-carrera-12-1,Calle 13 con Carrera 12,2.436255,-76.613711,estimated
+e-calle-13-con-carrera-13-1,Calle 13 con Carrera 13,2.436375,-76.614619,estimated
+e-calle-13-con-carrera-14-1,Calle 13 con Carrera 14,2.436808,-76.615161,estimated
+e-calle-13-con-carrera-15-1,Calle 13 con Carrera 15,2.436835,-76.615769,estimated
+e-calle-13-con-carrera-28a-1,Calle 13 con Carrera 28A,2.444332,-76.626844,estimated
+e-calle-13-con-carrera-29-1,Calle 13 con Carrera 29,2.445371,-76.627583,estimated
+e-calle-13-con-carrera-3-1,Calle 13 con Carrera 3,2.433863,-76.605670,estimated
+e-calle-13-con-carrera-3-2,Calle 13 con Carrera 3,2.433853,-76.605949,estimated
+e-calle-13-con-carrera-31-1,Calle 13 con Carrera 31,2.446386,-76.628540,estimated
+e-calle-13-con-carrera-4-1,Calle 13 con Carrera 4,2.434047,-76.606521,estimated
+e-calle-13-con-carrera-5-2,Calle 13 con Carrera 5,2.434259,-76.607601,estimated
+e-calle-13-con-carrera-6-1,Calle 13 con Carrera 6 (Galería Alfonso López),2.434446,-76.608481,estimated
+e-calle-13-con-carrera-6-2,Calle 13 con Carrera 6 (Galería Alfonso López),2.434427,-76.608759,estimated
+e-calle-13-con-carrera-8-1,Calle 13 con Carrera 8,2.434820,-76.610208,estimated
+e-calle-13-con-carrera-8-2,Calle 13 con Carrera 8,2.434815,-76.610499,estimated
+e-calle-13-con-carrera-8b-1,Calle 13 con Carrera 8B,2.435001,-76.610985,estimated
+e-calle-13-con-carrera-9-1,Calle 13 con Carrera 9 (Plaza de Toros),2.435227,-76.611184,estimated
+e-calle-14-con-carrera-18d-1,Calle 14 con Carrera 18D,2.437968,-76.618595,estimated
+e-calle-14-con-carrera-19-1,Calle 14 con Carrera 19,2.438155,-76.618608,estimated
+e-calle-14-con-carrera-28a-1,Calle 14 con Carrera 28A,2.444681,-76.627415,estimated
+e-calle-14-con-carrera-29-1,Calle 14 con Carrera 29,2.444359,-76.627235,estimated
+e-calle-15-con-carrera-17a-1,Calle 15 con Carrera 17A,2.435381,-76.618118,estimated
+e-calle-15-con-carrera-17a-2,Calle 15 con Carrera 17A,2.435374,-76.617841,estimated
+e-calle-15-con-carrera-17b-bis-1,Calle 15 con Carrera 17B Bis,2.435522,-76.618281,estimated
+e-calle-15-con-carrera-18a-1,Calle 15 con Carrera 18A,2.436089,-76.620589,estimated
+e-calle-15-con-carrera-18a-2,Calle 15 con Carrera 18A,2.436126,-76.620313,estimated
+e-calle-15-con-carrera-20-1,Calle 15 con Carrera 20,2.438345,-76.621858,estimated
+e-calle-15-con-carrera-20-2,Calle 15 con Carrera 20,2.438168,-76.621660,estimated
+e-calle-15-con-carrera-21d-1,Calle 15 con Carrera 21D,2.440251,-76.623452,estimated
+e-calle-15-con-carrera-28a-1,Calle 15 con Carrera 28A,2.444601,-76.627705,estimated
+e-calle-15-con-carrera-29-2,Calle 15 con Carrera 29,2.445221,-76.628226,estimated
+e-calle-15-con-carrera-30-1,Calle 15 con Carrera 30,2.445407,-76.628266,estimated
+e-calle-15-norte-con-carrera-2-1,Calle 15 Norte con Carrera 2,2.448146,-76.598017,estimated
+e-calle-15-norte-con-carrera-4c-1,Calle 15 Norte con Carrera 4C (Facultad de Salud),2.450397,-76.598368,estimated
+e-calle-16-con-calle-17-1,Calle 16 con Calle 17,2.434276,-76.613706,estimated
+e-calle-16-con-carrera-27-1,Calle 16 con Carrera 27,2.442992,-76.627526,estimated
+e-calle-17-cerca-de-carrera-3b-este-1,Calle 17 - Santa Mónica,2.431085,-76.603960,estimated
+e-calle-17-con-calle-16-1,Calle 17 con Calle 16,2.434295,-76.613928,estimated
+e-calle-17-con-carrera-12-1,Calle 17 con Carrera 12,2.433406,-76.615792,estimated
+e-calle-17-con-carrera-1b-este-1,Calle 17 con Carrera 1B Este,2.431182,-76.604719,estimated
+e-calle-17-con-carrera-3-1,Calle 17 con Carrera 3,2.431987,-76.606421,estimated
+e-calle-17-con-carrera-3-2,Calle 17 con Carrera 3,2.431907,-76.606719,estimated
+e-calle-17-con-carrera-6-1,Calle 17 con Carrera 6,2.432250,-76.609174,estimated
+e-calle-17-con-carrera-6a-1,Calle 17 con Carrera 6A,2.432322,-76.609886,estimated
+e-calle-17-con-carrera-9-1,Calle 17 con Carrera 9,2.433533,-76.611736,estimated
+e-calle-17-con-carrera-9-2,Calle 17 con Carrera 9,2.433506,-76.612025,estimated
+e-calle-17-con-variante-sur-1,Calle 17 con Variante Sur,2.434651,-76.613918,estimated
+e-calle-18-con-carretera-panamericana-1,Calle 18 con Panamericana,2.448721,-76.635608,estimated
+e-calle-18-norte-con-carrera-7-1,Calle 18 Norte con Carrera 7,2.453244,-76.597467,estimated
+e-calle-18-norte-con-carrera-7-2,Calle 18 Norte con Carrera 7,2.453425,-76.597648,estimated
+e-calle-19-con-carrera-32-1,Calle 19 con Carrera 32,2.443963,-76.630108,estimated
+e-calle-1a-con-carrera-6-1,Calle 1A con Carrera 6,2.446367,-76.604035,estimated
+e-calle-2-con-carrera-38-1,Calle 2 con Carrera 38,2.454455,-76.631312,estimated
+e-calle-2-con-carrera-39a-1,Calle 2 con Carrera 39A,2.455188,-76.631694,estimated
+e-calle-2-con-carrera-41-1,Calle 2 con Carrera 41,2.456883,-76.632816,estimated
+e-calle-2-con-carrera-42-1,Calle 2 con Carrera 42,2.457276,-76.632976,estimated
+e-calle-2-con-carrera-48a-1,Calle 2 con Carrera 48A,2.459220,-76.636564,estimated
+e-calle-2-con-carrera-48a-2,Calle 2 con Carrera 48A,2.459301,-76.636296,estimated
+e-calle-2-con-carrera-52-1,Calle 2 con Carrera 52,2.463531,-76.639830,estimated
+e-calle-2-con-carrera-56-1,Calle 2 con Carrera 56,2.461730,-76.644251,estimated
+e-calle-2-con-carrera-57-1,Calle 2 con Carrera 57,2.461490,-76.645439,estimated
+e-calle-21-con-carrera-28-1,Calle 21 con Carrera 28,2.442293,-76.629675,estimated
+e-calle-22-con-carrera-28-1,Calle 22 con Carrera 28,2.441959,-76.629530,estimated
+e-calle-22b-con-carrera-28a-1,Calle 22B con Carrera 28A,2.444175,-76.622324,estimated
+e-calle-25-norte-con-carrera-2-1,Calle 25 Norte con Carrera 2,2.451822,-76.589899,estimated
+e-calle-25-norte-con-carrera-4a-1,Calle 25 Norte con Carrera 4A,2.454517,-76.590521,estimated
+e-calle-25-norte-con-carrera-4a-2,Calle 25 Norte con Carrera 4A,2.454057,-76.590151,estimated
+e-calle-25-norte-con-carrera-7-1,Calle 25 Norte con Carrera 7,2.457752,-76.592236,estimated
+e-calle-25-norte-con-carrera-8-1,Calle 25 Norte con Carrera 8,2.458387,-76.592565,estimated
+e-calle-29-con-carrera-12-1,Calle 29 con Carrera 12,2.427356,-76.615631,estimated
+e-calle-29-con-carrera-9-1,Calle 29 con Carrera 9,2.426900,-76.614039,estimated
+e-calle-2d-con-carrera-40-1,Calle 2D con Carrera 40,2.455432,-76.632546,estimated
+e-calle-3-con-carrera-57-1,Calle 3 con Carrera 57,2.459571,-76.645247,estimated
+e-calle-3-norte-con-carrera-10-1,Calle 3 Norte con Carrera 10,2.447710,-76.607469,estimated
+e-calle-4-con-carrera-10-1,Calle 4 con Carrera 10,2.443343,-76.609061,estimated
+e-calle-4-con-carrera-12-1,Calle 4 con Carrera 12,2.443918,-76.610791,estimated
+e-calle-4-con-carrera-15-1,Calle 4 con Carrera 15,2.444731,-76.613051,estimated
+e-calle-4-con-carrera-17-1,Calle 4 con Carrera 17,2.445220,-76.614415,estimated
+e-calle-4-con-carrera-18-1,Calle 4 con Carrera 18,2.445796,-76.615612,estimated
+e-calle-4-con-carrera-20-1,Calle 4 con Carrera 20,2.446986,-76.618155,estimated
+e-calle-4-con-carrera-20-2,Calle 4 con Carrera 20,2.446537,-76.617192,estimated
+e-calle-4-con-carrera-22-1,Calle 4 con Carrera 22,2.447282,-76.618943,estimated
+e-calle-4-con-carrera-23-1,Calle 4 con Carrera 23,2.447722,-76.619720,estimated
+e-calle-4-con-carrera-41a-1,Calle 4 con Carrera 41A,2.454897,-76.634237,estimated
+e-calle-4a-con-carrera-37-1,Calle 4A con Carrera 37,2.453842,-76.629958,estimated
+e-calle-4a-con-carrera-38-1,Calle 4A con Carrera 38,2.453494,-76.632226,estimated
+e-calle-5-cerca-de-calle-2-1,Calle 5 - Indianapolis,2.457292,-76.648387,estimated
+e-calle-5-con-calle-5a-1,Calle 5 con Calle 5A,2.455038,-76.636387,estimated
+e-calle-5-con-calle-5a-2,Calle 5 con Calle 5A,2.454890,-76.636418,estimated
+e-calle-5-con-calle-6-1,Calle 5 con Calle 6,2.453821,-76.634138,estimated
+e-calle-5-con-calle-6-2,Calle 5 con Calle 6,2.438882,-76.600275,estimated
+e-calle-5-con-calle-9-1,Calle 5 con Calle 9,2.452755,-76.631845,estimated
+e-calle-5-con-calle-9-2,Calle 5 con Calle 9,2.452694,-76.632114,estimated
+e-calle-5-con-calle-9-3,Calle 5 con Calle 9,2.452252,-76.631323,estimated
+e-calle-5-con-carrera-11-1,Calle 5 con Carrera 11,2.443223,-76.611085,estimated
+e-calle-5-con-carrera-14-1,Calle 5 con Carrera 14,2.444009,-76.613068,estimated
+e-calle-5-con-carrera-15-1,Calle 5 con Carrera 15,2.444213,-76.613558,estimated
+e-calle-5-con-carrera-17-1,Calle 5 con Carrera 17 (Galería La Esmeralda),2.444805,-76.614799,estimated
+e-calle-5-con-carrera-18-1,Calle 5 con Carrera 18,2.445167,-76.615889,estimated
+e-calle-5-con-carrera-20-1,Calle 5 con Carrera 20,2.445919,-76.617677,estimated
+e-calle-5-con-carrera-20a-1,Calle 5 con Carrera 20A,2.445931,-76.617956,estimated
+e-calle-5-con-carrera-23-1,Calle 5 con Carrera 23,2.447189,-76.620395,estimated
+e-calle-5-con-carrera-25-2,Calle 5 con Carrera 25,2.447949,-76.621565,estimated
+e-calle-5-con-carrera-26-1,Calle 5 con Carrera 26,2.448437,-76.622466,estimated
+e-calle-5-con-carrera-26-2,Calle 5 con Carrera 26,2.448182,-76.622466,estimated
+e-calle-5-con-carrera-28-1,Calle 5 con Carrera 28,2.449873,-76.624885,estimated
+e-calle-5-con-carrera-28-2,Calle 5 con Carrera 28,2.449351,-76.624414,estimated
+e-calle-5-con-carrera-31-1,Calle 5 con Carrera 31,2.450327,-76.626756,estimated
+e-calle-5-con-carrera-32-1,Calle 5 con Carrera 32,2.450548,-76.627591,estimated
+e-calle-5-con-carrera-35-1,Calle 5 con Carrera 35,2.451586,-76.629735,estimated
+e-calle-5-con-carrera-35-2,Calle 5 con Carrera 35,2.451270,-76.629527,estimated
+e-calle-5-con-carrera-38-1,Calle 5 con Carrera 38,2.452966,-76.632224,estimated
+e-calle-5-con-carrera-41-1,Calle 5 con Carrera 41,2.453932,-76.634056,estimated
+e-calle-5-con-carrera-45a-1,Calle 5 con Carrera 45A,2.454803,-76.635880,estimated
+e-calle-5-con-carrera-45a-2,Calle 5 con Carrera 45A,2.454831,-76.635581,estimated
+e-calle-5-con-carrera-48-1,Calle 5 con Carrera 48,2.455154,-76.638078,estimated
+e-calle-5-con-carrera-48-2,Calle 5 con Carrera 48,2.455288,-76.637775,estimated
+e-calle-5-con-carrera-48-4,Calle 5 con Carrera 48,2.455154,-76.639015,estimated
+e-calle-5-con-carrera-52c-1,Calle 5 con Carrera 52C,2.455470,-76.641781,estimated
+e-calle-5-con-carrera-56-1,Calle 5 con Carrera 56,2.457438,-76.643284,estimated
+e-calle-5-con-carrera-56-3,Calle 5 con Carrera 56,2.456441,-76.642897,estimated
+e-calle-5-con-carrera-57-1,Calle 5 con Carrera 57,2.457233,-76.646461,estimated
+e-calle-5-con-carrera-57-2,Calle 5 con Carrera 57,2.457353,-76.644813,estimated
+e-calle-5-con-carrera-9-1,Calle 5 con Carrera 9,2.442185,-76.608789,estimated
+e-calle-5-con-carretera-panamericana-1,Calle 5 con Panamericana,2.455302,-76.639363,estimated
+e-calle-51-norte-cerca-de-transversal-7-1,Calle 51 Norte con Transversal 7,2.474039,-76.577927,estimated
+e-calle-51-norte-cerca-de-transversal-7-2,Calle 51 Norte con Transversal 7,2.474065,-76.578018,estimated
+e-calle-51-norte-con-carrera-11-1,Calle 51 Norte con Carrera 11,2.477557,-76.580711,estimated
+e-calle-51-norte-con-carrera-9-3,Calle 51 Norte con Carrera 9,2.475292,-76.579603,estimated
+e-calle-53-norte-con-carrera-13-1,Calle 53 Norte con Carrera 13,2.480398,-76.581379,estimated
+e-calle-53-norte-con-carrera-13-2,Calle 53 Norte con Carrera 13,2.480490,-76.581646,estimated
+e-calle-53-norte-con-carrera-17-1,Calle 53 Norte con Carrera 17,2.481173,-76.584671,estimated
+e-calle-53-norte-con-carretera-panamericana-1,Calle 53 Norte con Panamericana,2.482223,-76.587525,estimated
+e-calle-55-norte-con-carrera-13-1,Calle 55 Norte con Carrera 13,2.480491,-76.579433,estimated
+e-calle-56-norte-con-carrera-9-1,Calle 56 Norte con Carrera 9,2.478688,-76.576271,estimated
+e-calle-57-norte-con-carrera-12-1,Calle 57 Norte con Carrera 12,2.481212,-76.577889,estimated
+e-calle-5b-con-carrera-17-1,Calle 5B con Carrera 17,2.444259,-76.614622,estimated
+e-calle-6-con-carrera-12-1,Calle 6 con Carrera 12,2.442387,-76.611991,estimated
+e-calle-6-con-carrera-14-1,Calle 6 con Carrera 14,2.442859,-76.613321,estimated
+e-calle-6-con-carrera-5-1,Calle 6 con Carrera 5,2.440162,-76.605331,estimated
+e-calle-6-con-variante-sur-1,Calle 6 con Variante Sur,2.437962,-76.598759,estimated
+e-calle-60-norte-con-carrera-11-1,Calle 60 Norte con Carrera 11,2.485261,-76.577264,estimated
+e-calle-60-norte-con-carrera-16-1,Calle 60 Norte con Carrera 16,2.487479,-76.576915,estimated
+e-calle-60-norte-con-transversal-9-1,Calle 60 Norte con Transversal 9,2.483419,-76.578100,estimated
+e-calle-65-norte-cerca-de-calle-64-norte-1,Calle 65 Norte - Los Ángeles,2.476505,-76.567359,estimated
+e-calle-65-norte-cerca-de-calle-64-norte-2,Calle 65 Norte - Los Robles,2.474743,-76.565430,estimated
+e-calle-65-norte-cerca-de-calle-66-norte-1,Calle 65 Norte - Los Robles,2.475490,-76.563765,estimated
+e-calle-65-norte-cerca-de-calle-66-norte-2,Calle 65 Norte - Los Robles,2.475644,-76.563750,estimated
+e-calle-65-norte-cerca-de-carrera-8g-1,Calle 65 Norte - aire de paz,2.479150,-76.567271,estimated
+e-calle-65-norte-cerca-de-carrera-8g-2,Calle 65 Norte - aire de paz,2.479170,-76.567176,estimated
+e-calle-65-norte-cerca-de-carrera-9-1,Calle 65 Norte - aire de paz,2.480791,-76.569439,estimated
+e-calle-65-norte-cerca-de-carrera-9-2,Calle 65 Norte - aire de paz,2.480727,-76.569265,estimated
+e-calle-65-norte-cerca-de-diagonal-67-norte-1,Calle 65 Norte - Los Ángeles,2.476958,-76.565922,estimated
+e-calle-65-norte-cerca-de-diagonal-67-norte-2,Calle 65 Norte - Los Ángeles,2.477038,-76.565914,estimated
+e-calle-66-norte-con-carrera-13-1,Calle 66 Norte con Carrera 13,2.485354,-76.568896,estimated
+e-calle-67-norte-con-carrera-17-1,Calle 67 Norte con Carrera 17,2.487617,-76.568386,estimated
+e-calle-68-norte-con-carrera-13-1,Calle 68 Norte con Carrera 13,2.484973,-76.566467,estimated
+e-calle-68-norte-con-carrera-15-1,Calle 68 Norte con Carrera 15,2.485973,-76.566672,estimated
+e-calle-68-norte-con-carrera-16-1,Calle 68 Norte con Carrera 16,2.487017,-76.567017,estimated
+e-calle-69-norte-cerca-de-carrera-1-1,Calle 69 Norte - Villa del Norte,2.471642,-76.553309,estimated
+e-calle-69-norte-con-calle-73b-norte-1,Calle 69 Norte con Calle 73B Norte,2.471869,-76.550687,estimated
+e-calle-69-norte-con-calle-73b-norte-3,Calle 69 Norte con Calle 73B Norte,2.471312,-76.549382,estimated
+e-calle-69-norte-con-calle-74-norte-1,Calle 69 Norte con Calle 74 Norte,2.472590,-76.547964,estimated
+e-calle-69-norte-con-calle-74-norte-2,Calle 69 Norte con Calle 74 Norte,2.472040,-76.548476,estimated
+e-calle-69-norte-con-carrera-1-1,Calle 69 Norte con Carrera 1,2.472036,-76.554558,estimated
+e-calle-69-norte-con-carrera-1-2,Calle 69 Norte con Carrera 1,2.472483,-76.555185,estimated
+e-calle-69-norte-con-carrera-2a-1,Calle 69 Norte con Carrera 2A,2.472833,-76.557080,estimated
+e-calle-69-norte-con-carrera-5-1,Calle 69 Norte con Carrera 5,2.474674,-76.559862,estimated
+e-calle-69-norte-con-carrera-6-1,Calle 69 Norte con Carrera 6,2.476125,-76.561001,estimated
+e-calle-7-con-carrera-20-1,Calle 7 con Carrera 20,2.443697,-76.618389,estimated
+e-calle-7-con-carrera-20-2,Calle 7 con Carrera 20,2.443684,-76.618111,estimated
+e-calle-7-con-carrera-22a-2,Calle 7 con Carrera 22A,2.444866,-76.620675,estimated
+e-calle-7-con-carrera-3-1,Calle 7 con Carrera 3 (Colegio Ulloa),2.438712,-76.604179,estimated
+e-calle-7-con-carrera-4-1,Calle 7 con Carrera 4,2.445605,-76.602673,estimated
+e-calle-7-con-carrera-4-2,Calle 7 con Carrera 4,2.445460,-76.602520,estimated
+e-calle-7-con-carrera-5-1,Calle 7 con Carrera 5 (Galería Barrio Bolívar),2.446317,-76.602895,estimated
+e-calle-7-con-carrera-5-2,Calle 7 con Carrera 5,2.439341,-76.605929,estimated
+e-calle-7-con-carrera-6-2,Calle 7 con Carrera 6 (Galería Barrio Bolívar),2.447131,-76.603273,estimated
+e-calle-7-con-carrera-7-1,Calle 7 con Carrera 7,2.439985,-76.607659,estimated
+e-calle-7-con-carrera-9-1,Calle 7 con Carrera 9,2.440590,-76.609399,estimated
+e-calle-70b-norte-con-carrera-4b-1,Calle 70B Norte con Carrera 4B,2.474578,-76.558175,estimated
+e-calle-70b-norte-con-carrera-5-1,Calle 70B Norte con Carrera 5,2.475237,-76.558686,estimated
+e-calle-70b-norte-con-carrera-5a-1,Calle 70B Norte con Carrera 5A (Parque Multiusos La Paz),2.475953,-76.559241,estimated
+e-calle-70b-norte-con-carrera-6-1,Calle 70B Norte con Carrera 6,2.476686,-76.559808,estimated
+e-calle-70b-norte-con-carrera-7-1,Calle 70B Norte con Carrera 7,2.477394,-76.560349,estimated
+e-calle-71-norte-con-carrera-3-1,Calle 71 Norte con Carrera 3,2.473787,-76.556851,estimated
+e-calle-71-norte-con-carrera-7b-2,Calle 71 Norte con Carrera 7B,2.478243,-76.560753,estimated
+e-calle-71-norte-con-carrera-8a-1,Calle 71 Norte con Carrera 8A,2.479249,-76.561429,estimated
+e-calle-71-norte-con-carrera-8a-2,Calle 71 Norte con Carrera 8A,2.478927,-76.561080,estimated
+e-calle-71-norte-con-carrera-8a-3,Calle 71 Norte con Carrera 8A,2.479793,-76.561502,estimated
+e-calle-71-norte-con-carrera-8c-2,Calle 71 Norte con Carrera 8C,2.480454,-76.561974,estimated
+e-calle-71-norte-con-carrera-8d-1,Calle 71 Norte con Carrera 8D,2.481303,-76.562395,estimated
+e-calle-71-norte-con-rotonda-guillermo-leon-valencia-1,Calle 71 Norte con Rotonda Guillermo León Valencia,2.482338,-76.562668,estimated
+e-calle-73-norte-con-carrera-12-1,Calle 73 Norte con Carrera 12,2.485006,-76.562416,estimated
+e-calle-73-norte-con-carrera-3-1,Calle 73 Norte con Carrera 3,2.474916,-76.555840,estimated
+e-calle-73-norte-con-carrera-5-1,Calle 73 Norte con Carrera 5,2.476407,-76.557608,estimated
+e-calle-73-norte-con-carrera-6-1,Calle 73 Norte con Carrera 6,2.477842,-76.558734,estimated
+e-calle-73b-norte-con-carrera-3a-1,Calle 73B Norte con Carrera 3A,2.475547,-76.556089,estimated
+e-calle-74-norte-cerca-de-carrera-2-1,Calle 74 Norte con Carrera 2,2.481784,-76.554192,estimated
+e-calle-74-norte-cerca-de-carrera-2-este-1,Calle 74 Norte con Carrera 2 Este,2.476782,-76.550197,estimated
+e-calle-74-norte-cerca-de-via-interna-1,Calle 74 Norte con Vía Interna,2.486399,-76.557717,estimated
+e-calle-74-norte-con-carrera-2c-este-1,Calle 74 Norte con Carrera 2C Este,2.474378,-76.548935,estimated
+e-calle-8-con-carrera-10-1,Calle 8 con Carrera 10,2.439963,-76.610310,estimated
+e-calle-8-con-carrera-18-1,Calle 8 con Carrera 18,2.441843,-76.616569,estimated
+e-calle-8-con-carrera-19-1,Calle 8 con Carrera 19,2.442117,-76.617511,estimated
+e-calle-8-con-carrera-7-1,Calle 8 con Carrera 7,2.439097,-76.607691,estimated
+e-calle-9-con-calle-8-1,Calle 9 con Calle 8,2.448487,-76.630346,estimated
+e-calle-9-con-calle-8-2,Calle 9 con Calle 8,2.448710,-76.630516,estimated
+e-calle-9-con-carrera-32-1,Calle 9 con Carrera 32,2.447086,-76.628785,estimated
+e-calle-9-con-carrera-32-2,Calle 9 con Carrera 32,2.447038,-76.629059,estimated
+e-calle-9-con-carrera-33-1,Calle 9 con Carrera 33,2.447202,-76.629561,estimated
+e-calle-9-con-carrera-34-1,Calle 9 con Carrera 34,2.447888,-76.630104,estimated
+e-calle-9-con-carrera-35-1,Calle 9 con Carrera 35,2.449460,-76.630840,estimated
+e-calle-9-con-carrera-35-2,Calle 9 con Carrera 35,2.449322,-76.630699,estimated
+e-calle-9-con-carrera-35b-1,Calle 9 con Carrera 35B,2.449597,-76.630817,estimated
+e-calle-9-con-carrera-36d-1,Calle 9 con Carrera 36D,2.450689,-76.631324,estimated
+e-calle-9-con-carrera-36d-2,Calle 9 con Carrera 36D,2.450863,-76.631543,estimated
+e-calle-9-con-carrera-37-1,Calle 9 con Carrera 37,2.451275,-76.631784,estimated
+e-calle-9-con-carrera-37a-1,Calle 9 con Carrera 37A,2.451569,-76.632092,estimated
+e-carrera-1-con-calle-11a-1,Carrera 1 con Calle 11A,2.434620,-76.604017,estimated
+e-carrera-1-con-calle-7-este-1,Carrera 1 con Calle 7 Este,2.438433,-76.602238,estimated
+e-carrera-1-este-con-calle-9-1,Carrera 1 Este con Calle 9,2.436850,-76.602679,estimated
+e-carrera-10-con-calle-30-1,Carrera 10 con Calle 30,2.425289,-76.615037,estimated
+e-carrera-10a-con-calle-66-norte-1,Carrera 10A con Calle 66 Norte,2.482604,-76.569172,estimated
+e-carrera-10a-con-calle-66-norte-2,Carrera 10A con Calle 66 Norte,2.482694,-76.568907,estimated
+e-carrera-11-con-calle-2-norte-1,Carrera 11 con Calle 2 Norte,2.447320,-76.608790,estimated
+e-carrera-11-con-calle-55-norte-1,Carrera 11 con Calle 55 Norte,2.479443,-76.578389,estimated
+e-carrera-11-con-calle-7-1,Carrera 11 con Calle 7,2.441221,-76.611486,estimated
+e-carrera-12-con-calle-32c-1,Carrera 12 con Calle 32C,2.421329,-76.615307,estimated
+e-carrera-12-con-calle-33-1,Carrera 12 con Calle 33,2.419706,-76.615901,estimated
+e-carrera-12-con-calle-60-norte-1,Carrera 12 con Calle 60 Norte,2.485949,-76.577498,estimated
+e-carrera-12-con-calle-69-norte-1,Carrera 12 con Calle 69 Norte,2.484103,-76.565267,estimated
+e-carrera-12-con-calle-70-norte-1,Carrera 12 con Calle 70 Norte,2.484247,-76.564702,estimated
+e-carrera-12-con-calle-72-norte-2,Carrera 12 con Calle 72 Norte,2.484925,-76.563176,estimated
+e-carrera-12-con-calle-73-norte-1,Carrera 12 con Calle 73 Norte,2.485023,-76.562637,estimated
+e-carrera-12-con-carrera-10-1,Carrera 12 con Carrera 10,2.423365,-76.615614,estimated
+e-carrera-12-con-carrera-16a-1,Carrera 12 con Carrera 16A,2.433697,-76.616371,estimated
+e-carrera-12-con-carrera-9-1,Carrera 12 con Carrera 9,2.422182,-76.615292,estimated
+e-carrera-14-con-calle-5-1,Carrera 14 con Calle 5,2.443852,-76.612955,estimated
+e-carrera-16-con-calle-60-norte-1,Carrera 16 con Calle 60 Norte,2.487283,-76.577052,estimated
+e-carrera-17-con-calle-1-1,Carrera 17 con Calle 1,2.446261,-76.614067,estimated
+e-carrera-17-con-calle-11-1,Carrera 17 con Calle 11,2.439107,-76.615805,estimated
+e-carrera-17-con-calle-11-3,Carrera 17 con Calle 11,2.439476,-76.615890,estimated
+e-carrera-17-con-calle-12-1,Carrera 17 con Calle 12,2.437814,-76.616247,estimated
+e-carrera-17-con-calle-13-1,Carrera 17 con Calle 13,2.437250,-76.617188,estimated
+e-carrera-17-con-calle-13-2,Carrera 17 con Calle 13,2.437530,-76.617200,estimated
+e-carrera-17-con-calle-13a-1,Carrera 17 con Calle 13A,2.437207,-76.616134,estimated
+e-carrera-17-con-calle-14-1,Carrera 17 con Calle 14,2.435689,-76.616466,estimated
+e-carrera-17-con-calle-14-2,Carrera 17 con Calle 14,2.436461,-76.616608,estimated
+e-carrera-17-con-calle-2-1,Carrera 17 con Calle 2,2.447287,-76.613922,estimated
+e-carrera-17-con-calle-5-1,Carrera 17 con Calle 5 (Galería La Esmeralda),2.444690,-76.614856,estimated
+e-carrera-17-con-calle-55c-norte-1,Carrera 17 con Calle 55C Norte,2.489563,-76.582250,estimated
+e-carrera-17-con-calle-56-norte-1,Carrera 17 con Calle 56 Norte,2.488985,-76.580340,estimated
+e-carrera-17-con-calle-5b-1,Carrera 17 con Calle 5B (Galería La Esmeralda),2.444140,-76.614751,estimated
+e-carrera-17-con-calle-5b-2,Carrera 17 con Calle 5B (Galería La Esmeralda),2.444485,-76.614944,estimated
+e-carrera-17-con-calle-6-1,Carrera 17 con Calle 6,2.443292,-76.615173,estimated
+e-carrera-17-con-calle-60-norte-1,Carrera 17 con Calle 60 Norte,2.488445,-76.576817,estimated
+e-carrera-17-con-calle-61-norte-1,Carrera 17 con Calle 61 Norte,2.488474,-76.575674,estimated
+e-carrera-17-con-calle-61a-norte-1,Carrera 17 con Calle 61A Norte,2.488389,-76.575366,estimated
+e-carrera-17-con-calle-63-norte-1,Carrera 17 con Calle 63 Norte,2.488426,-76.572955,estimated
+e-carrera-17-con-calle-63b-norte-1,Carrera 17 con Calle 63B Norte,2.488354,-76.572625,estimated
+e-carrera-17-con-calle-64c-norte-1,Carrera 17 con Calle 64C Norte,2.488123,-76.570340,estimated
+e-carrera-17-con-calle-65-norte-1,Carrera 17 con Calle 65 Norte,2.487858,-76.569629,estimated
+e-carrera-17-con-calle-67-norte-1,Carrera 17 con Calle 67 Norte,2.487775,-76.568293,estimated
+e-carrera-17-con-calle-68-norte-1,Carrera 17 con Calle 68 Norte,2.487625,-76.567327,estimated
+e-carrera-17-con-calle-7a-2,Carrera 17 con Calle 7A,2.442027,-76.615414,estimated
+e-carrera-17-con-calle-8-2,Carrera 17 con Calle 8,2.441041,-76.615385,estimated
+e-carrera-17-con-calle-8c-1,Carrera 17 con Calle 8C,2.440440,-76.615690,estimated
+e-carrera-17-con-carrera-12-1,Carrera 17 con Carrera 12,2.434451,-76.616694,estimated
+e-carrera-17-con-carrera-16b-1,Carrera 17 con Carrera 16B,2.433109,-76.617099,estimated
+e-carrera-17-con-diagonal-28-1,Carrera 17 con Diagonal 28,2.431752,-76.619457,estimated
+e-carrera-17-con-rotonda-aeropuerto-1,Carrera 17 con Rotonda Aeropuerto,2.450121,-76.609461,estimated
+e-carrera-2-cerca-de-calle-15-norte-1,Carrera 2 - Vereda Pomona,2.447840,-76.595577,estimated
+e-carrera-2-con-calle-10-norte-1,Carrera 2 con Calle 10 Norte,2.446633,-76.599445,estimated
+e-carrera-2-con-calle-15-norte-1,Carrera 2 con Calle 15 Norte,2.447796,-76.596308,estimated
+e-carrera-2-con-calle-15-norte-2,Carrera 2 con Calle 15 Norte,2.447168,-76.598135,estimated
+e-carrera-2-con-calle-20-norte-1,Carrera 2 con Calle 20 Norte,2.448878,-76.593941,estimated
+e-carrera-2-con-calle-20-norte-2,Carrera 2 con Calle 20 Norte,2.449858,-76.592707,estimated
+e-carrera-2-con-calle-21b-norte-1,Carrera 2 con Calle 21B Norte,2.450601,-76.591936,estimated
+e-carrera-2-con-calle-25-norte-1,Carrera 2 con Calle 25 Norte,2.451446,-76.589771,estimated
+e-carrera-2-con-calle-73c-norte-1,Carrera 2 con Calle 73C Norte,2.475231,-76.554929,estimated
+e-carrera-2-con-calle-9-1,Carrera 2 con Calle 9,2.436501,-76.603795,estimated
+e-carrera-2-con-carrera-2a-1,Carrera 2 con Carrera 2A,2.446114,-76.599948,estimated
+e-carrera-20-con-calle-11-1,Carrera 20 con Calle 11,2.440480,-76.619262,estimated
+e-carrera-20-con-calle-11-2,Carrera 20 con Calle 11,2.440202,-76.619284,estimated
+e-carrera-20a-con-calle-10-1,Carrera 20A con Calle 10,2.439813,-76.621471,estimated
+e-carrera-21d-con-calle-15-1,Carrera 21D con Calle 15,2.440479,-76.623579,estimated
+e-carrera-22-con-carrera-23-1,Carrera 22 con Carrera 23,2.439227,-76.627590,estimated
+e-carrera-23-bis-con-carrera-28a-1,Carrera 23 Bis con Carrera 28A,2.444203,-76.622470,estimated
+e-carrera-23-con-calle-13-1,Carrera 23 con Calle 13,2.444061,-76.626737,estimated
+e-carrera-23-con-calle-14-1,Carrera 23 con Calle 14,2.444114,-76.626821,estimated
+e-carrera-23-con-calle-22b-1,Carrera 23 con Calle 22B,2.441456,-76.624561,estimated
+e-carrera-23-con-calle-5-1,Carrera 23 con Calle 5,2.447442,-76.620194,estimated
+e-carrera-23-con-calle-5-2,Carrera 23 con Calle 5,2.447016,-76.620263,estimated
+e-carrera-23-con-calle-6-1,Carrera 23 con Calle 6,2.445962,-76.620820,estimated
+e-carrera-23-con-calle-6-2,Carrera 23 con Calle 6,2.446276,-76.620837,estimated
+e-carrera-23-con-calle-6b-1,Carrera 23 con Calle 6B,2.445597,-76.621182,estimated
+e-carrera-23-con-calle-9-este-1,Carrera 23 con Calle 9 Este,2.443874,-76.623798,estimated
+e-carrera-23-con-calle-9-este-2,Carrera 23 con Calle 9 Este,2.443632,-76.623938,estimated
+e-carrera-23-con-carrera-21c-1,Carrera 23 con Carrera 21C,2.441143,-76.622884,estimated
+e-carrera-23-con-carrera-21d-1,Carrera 23 con Carrera 21D,2.441214,-76.622713,estimated
+e-carrera-23-con-carrera-22c-1,Carrera 23 con Carrera 22C,2.441504,-76.625219,estimated
+e-carrera-23-con-carrera-23b-2,Carrera 23 con Carrera 23B,2.442820,-76.625112,estimated
+e-carrera-23-con-carrera-24-1,Carrera 23 con Carrera 24,2.443261,-76.625344,estimated
+e-carrera-23-con-carrera-25-1,Carrera 23 con Carrera 25,2.442396,-76.626708,estimated
+e-carrera-23-con-carrera-26-1,Carrera 23 con Carrera 26,2.443629,-76.625556,estimated
+e-carrera-23-con-carrera-26a-1,Carrera 23 con Carrera 26A,2.443073,-76.626978,estimated
+e-carrera-23-con-carrera-26a-2,Carrera 23 con Carrera 26A,2.442867,-76.626797,estimated
+e-carrera-23-con-carrera-28a-1,Carrera 23 con Carrera 28A,2.444433,-76.622165,estimated
+e-carrera-28-con-calle-21-1,Carrera 28 con Calle 21,2.442093,-76.629578,estimated
+e-carrera-29-con-calle-18-1,Carrera 29 con Calle 18,2.443396,-76.629178,estimated
+e-carrera-29-con-carrera-31-1,Carrera 29 con Carrera 31,2.442341,-76.630700,estimated
+e-carrera-2a-con-carrera-71-norte-1,Carrera 2A con Carrera 71 Norte,2.473285,-76.556242,estimated
+e-carrera-3-cerca-de-calle-4-1,Carrera 3 con Calle 4,2.471386,-76.645189,estimated
+e-carrera-3-con-calle-1-1,Carrera 3 con Calle 1,2.443820,-76.602183,estimated
+e-carrera-3-con-calle-10-1,Carrera 3 con Calle 10,2.479359,-76.645720,estimated
+e-carrera-3-con-calle-11-1,Carrera 3 con Calle 11,2.480694,-76.646026,estimated
+e-carrera-3-con-calle-11a-1,Carrera 3 con Calle 11A,2.434810,-76.605388,estimated
+e-carrera-3-con-calle-2-1,Carrera 3 con Calle 2,2.442960,-76.602482,estimated
+e-carrera-3-con-calle-3-1,Carrera 3 con Calle 3,2.442092,-76.602795,estimated
+e-carrera-3-con-calle-3-norte-1,Carrera 3 con Calle 3 Norte,2.445830,-76.601538,estimated
+e-carrera-3-con-calle-4-1,Carrera 3 con Calle 4,2.441220,-76.603090,estimated
+e-carrera-3-con-calle-4-2,Carrera 3 con Calle 4,2.473703,-76.644588,estimated
+e-carrera-3-con-calle-5-1,Carrera 3 con Calle 5,2.474853,-76.644463,estimated
+e-carrera-3-con-calle-5-2,Carrera 3 con Calle 5,2.440351,-76.603383,estimated
+e-carrera-3-con-calle-6-1,Carrera 3 con Calle 6,2.439462,-76.603708,estimated
+e-carrera-3-con-calle-7-1,Carrera 3 con Calle 7 (Colegio Ulloa),2.438560,-76.604053,estimated
+e-carrera-3-con-calle-8-1,Carrera 3 con Calle 8,2.437672,-76.604388,estimated
+e-carrera-3-con-via-a-julumito-1,Carrera 3 con Vía a Julumito,2.467679,-76.644041,estimated
+e-carrera-30a-con-calle-15-1,Carrera 30A con Calle 15,2.445754,-76.628435,estimated
+e-carrera-32-con-calle-12-1,Carrera 32 con Calle 12,2.446700,-76.628943,estimated
+e-carrera-32-con-calle-14-1,Carrera 32 con Calle 14,2.446500,-76.629077,estimated
+e-carrera-32-con-carretera-panamericana-1,Carrera 32 con Panamericana,2.442457,-76.632146,estimated
+e-carrera-33-con-calle-13-1,Carrera 33 con Calle 13,2.446986,-76.629736,estimated
+e-carrera-33-con-calle-13-2,Carrera 33 con Calle 13,2.446716,-76.629659,estimated
+e-carrera-33-con-calle-15-1,Carrera 33 con Calle 15,2.446170,-76.629671,estimated
+e-carrera-33-con-calle-18-1,Carrera 33 con Calle 18,2.444549,-76.630338,estimated
+e-carrera-37-con-calle-14-1,Carrera 37 con Calle 14,2.450094,-76.633552,estimated
+e-carrera-37-con-calle-5-1,Carrera 37 con Calle 5,2.452932,-76.631959,estimated
+e-carrera-37-con-carretera-panamericana-1,Carrera 37 con Panamericana,2.448857,-76.635349,estimated
+e-carrera-37a-con-calle-15-1,Carrera 37A con Calle 15,2.450460,-76.634338,estimated
+e-carrera-37a-con-calle-7-1,Carrera 37A con Calle 7,2.451596,-76.633756,estimated
+e-carrera-37a-con-carrera-37c-1,Carrera 37A con Carrera 37C,2.451806,-76.632521,estimated
+e-carrera-37a-con-carrera-38-1,Carrera 37A con Carrera 38,2.451936,-76.632793,estimated
+e-carrera-38-con-calle-16-1,Carrera 38 con Calle 16,2.450109,-76.635102,estimated
+e-carrera-38b-con-calle-15-1,Carrera 38B con Calle 15,2.450810,-76.634615,estimated
+e-carrera-39-con-calle-2a-1,Carrera 39 con Calle 2A,2.454947,-76.631810,estimated
+e-carrera-39-con-calle-3-1,Carrera 39 con Calle 3,2.454813,-76.632035,estimated
+e-carrera-3b-este-con-calle-15-1,Carrera 3B Este con Calle 15,2.431411,-76.602045,estimated
+e-carrera-4-con-calle-11-1,Carrera 4 con Calle 11,2.435751,-76.606124,estimated
+e-carrera-4-con-calle-15-1,Carrera 4 con Calle 15,2.433380,-76.606955,estimated
+e-carrera-4-con-calle-2-1,Carrera 4 con Calle 2,2.443501,-76.603342,estimated
+e-carrera-4-con-calle-4-1,Carrera 4 con Calle 4,2.441780,-76.603939,estimated
+e-carrera-4-con-calle-6-1,Carrera 4 con Calle 6,2.440020,-76.604559,estimated
+e-carrera-4-con-calle-70b-norte-1,Carrera 4 con Calle 70B Norte,2.474299,-76.557833,estimated
+e-carrera-4-con-calle-71-norte-2,Carrera 4 con Calle 71 Norte,2.474422,-76.557548,estimated
+e-carrera-4-con-calle-71a-norte-1,Carrera 4 con Calle 71A Norte,2.474750,-76.557233,estimated
+e-carrera-4-con-calle-73g-norte-1,Carrera 4 con Calle 73G Norte,2.476869,-76.555773,estimated
+e-carrera-4-con-calle-8-1,Carrera 4 con Calle 8,2.438289,-76.605213,estimated
+e-carrera-41-con-calle-2b-1,Carrera 41 con Calle 2B,2.456352,-76.632899,estimated
+e-carrera-42-con-calle-2-este-1,Carrera 42 con Calle 2 Este,2.456169,-76.634046,estimated
+e-carrera-42-con-calle-2a-1,Carrera 42 con Calle 2A,2.457232,-76.633374,estimated
+e-carrera-44-con-calle-2b-1,Carrera 44 con Calle 2B,2.458277,-76.634647,estimated
+e-carrera-44-con-calle-2b-2,Carrera 44 con Calle 2B,2.458404,-76.634406,estimated
+e-carrera-48d-con-calle-2-1,Carrera 48D con Calle 2,2.459386,-76.637276,estimated
+e-carrera-5-con-calle-1-1,Carrera 5 con Calle 1,2.444400,-76.603874,estimated
+e-carrera-5-con-calle-3-1,Carrera 5 con Calle 3,2.442640,-76.604524,estimated
+e-carrera-51-con-carretera-panamericana-1,Carrera 51 con Panamericana,2.461656,-76.636265,estimated
+e-carrera-52-con-calle-2-1,Carrera 52 con Calle 2,2.463394,-76.639656,estimated
+e-carrera-52-con-calle-3d-1,Carrera 52 con Calle 3D,2.460633,-76.639657,estimated
+e-carrera-54-con-calle-2-1,Carrera 54 con Calle 2,2.464525,-76.642878,estimated
+e-carrera-56-con-calle-1-este-1,Carrera 56 con Calle 1 Este,2.465937,-76.645532,estimated
+e-carrera-56-con-calle-1f-1,Carrera 56 con Calle 1F,2.465169,-76.645519,estimated
+e-carrera-56-con-calle-2-1,Carrera 56 con Calle 2,2.463149,-76.644354,estimated
+e-carrera-56-con-calle-2d-1,Carrera 56 con Calle 2D,2.460786,-76.644176,estimated
+e-carrera-56-con-calle-4a-1,Carrera 56 con Calle 4A,2.458940,-76.643776,estimated
+e-carrera-56-con-calle-4d-1,Carrera 56 con Calle 4D,2.457581,-76.643354,estimated
+e-carrera-56-con-carrera-51-1,Carrera 56 con Carrera 51,2.462812,-76.644063,estimated
+e-carrera-57-con-calle-3-1,Carrera 57 con Calle 3,2.459905,-76.645214,estimated
+e-carrera-57-con-calle-3b-1,Carrera 57 con Calle 3B,2.459463,-76.645107,estimated
+e-carrera-57-con-calle-5-1,Carrera 57 con Calle 5,2.457551,-76.644741,estimated
+e-carrera-59-con-calle-5-1,Carrera 59 con Calle 5,2.457281,-76.644667,estimated
+e-carrera-5a-con-calle-26-norte-1,Carrera 5A con Calle 26 Norte,2.456249,-76.590637,estimated
+e-carrera-5b-con-calle-48-norte-1,Carrera 5B con Calle 48 Norte,2.469600,-76.576818,estimated
+e-carrera-5b-con-calle-50-norte-1,Carrera 5B con Calle 50 Norte,2.471297,-76.575222,estimated
+e-carrera-5b-con-calle-50-norte-2,Carrera 5B con Calle 50 Norte,2.471021,-76.575268,estimated
+e-carrera-5b-con-calle-53-norte-1,Carrera 5B con Calle 53 Norte,2.472599,-76.573913,estimated
+e-carrera-5b-con-calle-53-norte-2,Carrera 5B con Calle 53 Norte,2.472376,-76.574083,estimated
+e-carrera-5b-con-calle-57-norte-1,Carrera 5B con Calle 57 Norte,2.474241,-76.572768,estimated
+e-carrera-5b-con-calle-61-norte-1,Carrera 5B con Calle 61 Norte,2.476589,-76.569341,estimated
+e-carrera-5b-con-calle-61-norte-2,Carrera 5B con Calle 61 Norte,2.476374,-76.569521,estimated
+e-carrera-6-con-calle-1-norte-1,Carrera 6 con Calle 1 Norte,2.446218,-76.605489,estimated
+e-carrera-6-con-calle-1-norte-2,Carrera 6 con Calle 1 Norte,2.446037,-76.605387,estimated
+e-carrera-6-con-calle-10-norte-1,Carrera 6 con Calle 10 Norte,2.450270,-76.601768,estimated
+e-carrera-6-con-calle-10-norte-2,Carrera 6 con Calle 10 Norte,2.449496,-76.601251,estimated
+e-carrera-6-con-calle-10-norte-3,Carrera 6 con Calle 10 Norte,2.450698,-76.600927,estimated
+e-carrera-6-con-calle-11-1,Carrera 6 con Calle 11,2.436121,-76.607926,estimated
+e-carrera-6-con-calle-12-1,Carrera 6 con Calle 12 (Galería Alfonso López),2.435271,-76.608257,estimated
+e-carrera-6-con-calle-13-norte-1,Carrera 6 con Calle 13 Norte,2.451559,-76.599312,estimated
+e-carrera-6-con-calle-15-norte-1,Carrera 6 con Calle 15 Norte (Facultad de Salud),2.451521,-76.599078,estimated
+e-carrera-6-con-calle-15-norte-2,Carrera 6 con Calle 15 Norte,2.451804,-76.598914,estimated
+e-carrera-6-con-calle-18-norte-1,Carrera 6 con Calle 18 Norte,2.452340,-76.597436,estimated
+e-carrera-6-con-calle-18-norte-2,Carrera 6 con Calle 18 Norte,2.452093,-76.597632,estimated
+e-carrera-6-con-calle-18a-norte-1,Carrera 6 con Calle 18A Norte,2.452463,-76.596544,estimated
+e-carrera-6-con-calle-18a-norte-2,Carrera 6 con Calle 18A Norte,2.452676,-76.596443,estimated
+e-carrera-6-con-calle-19a-norte-1,Carrera 6 con Calle 19A Norte,2.453207,-76.594814,estimated
+e-carrera-6-con-calle-19a-norte-2,Carrera 6 con Calle 19A Norte,2.452950,-76.595062,estimated
+e-carrera-6-con-calle-1a-1,Carrera 6 con Calle 1A,2.446240,-76.604293,estimated
+e-carrera-6-con-calle-20-norte-1,Carrera 6 con Calle 20 Norte,2.453353,-76.593969,estimated
+e-carrera-6-con-calle-20-norte-2,Carrera 6 con Calle 20 Norte,2.453499,-76.594073,estimated
+e-carrera-6-con-calle-22-norte-1,Carrera 6 con Calle 22 Norte,2.454729,-76.592916,estimated
+e-carrera-6-con-calle-22-norte-2,Carrera 6 con Calle 22 Norte,2.454400,-76.592952,estimated
+e-carrera-6-con-calle-23-norte-1,Carrera 6 con Calle 23 Norte,2.455321,-76.592491,estimated
+e-carrera-6-con-calle-25-norte-1,Carrera 6 con Calle 25 Norte,2.456359,-76.591500,estimated
+e-carrera-6-con-calle-25-norte-2,Carrera 6 con Calle 25 Norte,2.456649,-76.591377,estimated
+e-carrera-6-con-calle-26b-norte-1,Carrera 6 con Calle 26B Norte,2.457292,-76.589446,estimated
+e-carrera-6-con-calle-27-norte-2,Carrera 6 con Calle 27 Norte,2.457934,-76.588587,estimated
+e-carrera-6-con-calle-30-norte-1,Carrera 6 con Calle 30 Norte,2.460061,-76.585485,estimated
+e-carrera-6-con-calle-31-norte-1,Carrera 6 con Calle 31 Norte,2.460491,-76.584731,estimated
+e-carrera-6-con-calle-35-norte-2,Carrera 6 con Calle 35 Norte,2.461831,-76.583290,estimated
+e-carrera-6-con-calle-35-norte-3,Carrera 6 con Calle 35 Norte,2.462201,-76.582697,estimated
+e-carrera-6-con-calle-40-norte-2,Carrera 6 con Calle 40 Norte,2.464106,-76.581427,estimated
+e-carrera-6-con-calle-40-norte-3,Carrera 6 con Calle 40 Norte,2.464943,-76.580789,estimated
+e-carrera-6-con-calle-42-norte-1,Carrera 6 con Calle 42 Norte,2.466514,-76.580190,estimated
+e-carrera-6-con-calle-44-norte-1,Carrera 6 con Calle 44 Norte,2.467347,-76.579428,estimated
+e-carrera-6-con-calle-45-norte-2,Carrera 6 con Calle 45 Norte,2.468196,-76.578949,estimated
+e-carrera-6-con-calle-46-norte-1,Carrera 6 con Calle 46 Norte,2.468863,-76.578363,estimated
+e-carrera-6-con-calle-47-norte-1,Carrera 6 con Calle 47 Norte,2.469277,-76.577758,estimated
+e-carrera-6-con-calle-48-norte-2,Carrera 6 con Calle 48 Norte,2.469943,-76.577304,estimated
+e-carrera-6-con-calle-7-1,Carrera 6 con Calle 7,2.439520,-76.606644,estimated
+e-carrera-6-con-calle-7-2,Carrera 6 con Calle 7 (Galería Barrio Bolívar),2.447068,-76.603479,estimated
+e-carrera-6-con-calle-8-norte-1,Carrera 6 con Calle 8 Norte (Parque Carlos Albán),2.448127,-76.603601,estimated
+e-carrera-6-con-calle-9-1,Carrera 6 con Calle 9,2.437771,-76.607287,estimated
+e-carrera-6-con-calle-9-norte-1,Carrera 6 con Calle 9 Norte (Parque Carlos Albán),2.447948,-76.602629,estimated
+e-carrera-6-con-calle-9-norte-2,Carrera 6 con Calle 9 Norte (Parque Carlos Albán),2.448785,-76.602832,estimated
+e-carrera-6-con-carrera-5-1,Carrera 6 con Carrera 5,2.458896,-76.586854,estimated
+e-carrera-7-con-calle-10-1,Carrera 7 con Calle 10,2.437520,-76.608432,estimated
+e-carrera-7-con-calle-13-1,Carrera 7 con Calle 13 (Galería Alfonso López),2.434720,-76.609480,estimated
+e-carrera-7b-con-calle-69-norte-1,Carrera 7B con Calle 69 Norte,2.477352,-76.561746,estimated
+e-carrera-8-con-calle-1-bis-1,Carrera 8 con Calle 1 Bis,2.445430,-76.606453,estimated
+e-carrera-8-con-calle-10-1,Carrera 8 con Calle 10,2.437540,-76.609345,estimated
+e-carrera-8-con-calle-4-1,Carrera 8 con Calle 4,2.442621,-76.607477,estimated
+e-carrera-8-con-calle-7-1,Carrera 8 con Calle 7,2.440131,-76.608396,estimated
+e-carrera-9-cerca-de-calle-32-norte-1,Carrera 9 - Galicia,2.463214,-76.589695,estimated
+e-carrera-9-cerca-de-calle-44-norte-1,Carrera 9 con Calle 44 Norte,2.470829,-76.582073,estimated
+e-carrera-9-cerca-de-calle-5-norte-1,Carrera 9 - El Modelo,2.450936,-76.607250,estimated
+e-carrera-9-cerca-de-calle-5-norte-2,Carrera 9 - El Modelo,2.450797,-76.607065,estimated
+e-carrera-9-cerca-de-calle-50-norte-1,Carrera 9 con Calle 50 Norte,2.473043,-76.580399,estimated
+e-carrera-9-cerca-de-carrera-11-1,Carrera 9 - El Modelo,2.451154,-76.607177,estimated
+e-carrera-9-con-calle-1-1,Carrera 9 con Calle 1,2.445650,-76.607444,estimated
+e-carrera-9-con-calle-1-2,Carrera 9 con Calle 1,2.446170,-76.607279,estimated
+e-carrera-9-con-calle-11-norte-1,Carrera 9 con Calle 11 Norte,2.453340,-76.602143,estimated
+e-carrera-9-con-calle-11-norte-2,Carrera 9 con Calle 11 Norte,2.452979,-76.602366,estimated
+e-carrera-9-con-calle-13-1,Carrera 9 con Calle 13 (Plaza de Toros),2.435022,-76.611367,estimated
+e-carrera-9-con-calle-14-1,Carrera 9 con Calle 14 (Plaza de Toros),2.434569,-76.611614,estimated
+e-carrera-9-con-calle-15-norte-1,Carrera 9 con Calle 15 Norte,2.453869,-76.600447,estimated
+e-carrera-9-con-calle-18-norte-1,Carrera 9 con Calle 18 Norte,2.455610,-76.597331,estimated
+e-carrera-9-con-calle-18-norte-2,Carrera 9 con Calle 18 Norte,2.455200,-76.597667,estimated
+e-carrera-9-con-calle-19-1,Carrera 9 con Calle 19,2.432200,-76.612240,estimated
+e-carrera-9-con-calle-20-norte-1,Carrera 9 con Calle 20 Norte,2.455755,-76.596655,estimated
+e-carrera-9-con-calle-22-norte-1,Carrera 9 con Calle 22 Norte,2.456763,-76.595497,estimated
+e-carrera-9-con-calle-25-norte-1,Carrera 9 con Calle 25 Norte,2.459605,-76.592861,estimated
+e-carrera-9-con-calle-25-norte-2,Carrera 9 con Calle 25 Norte,2.459220,-76.593287,estimated
+e-carrera-9-con-calle-27-norte-1,Carrera 9 con Calle 27 Norte,2.462121,-76.590987,estimated
+e-carrera-9-con-calle-27-norte-2,Carrera 9 con Calle 27 Norte,2.461173,-76.591521,estimated
+e-carrera-9-con-calle-3-1,Carrera 9 con Calle 3,2.444060,-76.607989,estimated
+e-carrera-9-con-calle-32-norte-1,Carrera 9 con Calle 32 Norte,2.464313,-76.589028,estimated
+e-carrera-9-con-calle-34-norte-1,Carrera 9 con Calle 34 Norte,2.465249,-76.587862,estimated
+e-carrera-9-con-calle-35-norte-1,Carrera 9 con Calle 35 Norte,2.466465,-76.587026,estimated
+e-carrera-9-con-calle-35-norte-2,Carrera 9 con Calle 35 Norte,2.467261,-76.586009,estimated
+e-carrera-9-con-calle-4-1,Carrera 9 con Calle 4,2.443210,-76.608306,estimated
+e-carrera-9-con-calle-51-norte-1,Carrera 9 con Calle 51 Norte,2.475562,-76.579831,estimated
+e-carrera-9-con-calle-51-norte-2,Carrera 9 con Calle 51 Norte,2.475025,-76.579880,estimated
+e-carrera-9-con-calle-53-norte-1,Carrera 9 con Calle 53 Norte,2.477592,-76.576942,estimated
+e-carrera-9-con-calle-57-norte-1,Carrera 9 con Calle 57 Norte,2.479856,-76.575466,estimated
+e-carrera-9-con-calle-6-1,Carrera 9 con Calle 6,2.441440,-76.608957,estimated
+e-carrera-9-con-calle-60-norte-1,Carrera 9 con Calle 60 Norte,2.479735,-76.575309,estimated
+e-carrera-9-con-calle-64-norte-1,Carrera 9 con Calle 64 Norte,2.481351,-76.572847,estimated
+e-carrera-9-con-calle-64-norte-2,Carrera 9 con Calle 64 Norte,2.481184,-76.573255,estimated
+e-carrera-9-con-calle-64b-norte-1,Carrera 9 con Calle 64B Norte,2.481418,-76.570683,estimated
+e-carrera-9-con-calle-64b-norte-2,Carrera 9 con Calle 64B Norte,2.481265,-76.570592,estimated
+e-carrera-9-con-calle-66-bis-norte-1,Carrera 9 con Calle 66 Bis Norte,2.481163,-76.568707,estimated
+e-carrera-9-con-calle-67-norte-1,Carrera 9 con Calle 67 Norte,2.481266,-76.567933,estimated
+e-carrera-9-con-calle-68-norte-2,Carrera 9 con Calle 68 Norte,2.481411,-76.565552,estimated
+e-carrera-9-con-calle-69-norte-1,Carrera 9 con Calle 69 Norte,2.481824,-76.564572,estimated
+e-carrera-9-con-calle-73-norte-1,Carrera 9 con Calle 73 Norte,2.484418,-76.561886,estimated
+e-carrera-9-con-calle-74-norte-1,Carrera 9 con Calle 74 Norte,2.484482,-76.561670,estimated
+e-carrera-9-con-calle-74-norte-2,Carrera 9 con Calle 74 Norte (Terraplaza),2.487124,-76.560774,estimated
+e-carrera-9-con-calle-74-norte-3,Carrera 9 con Calle 74 Norte (Terraplaza),2.487030,-76.560958,estimated
+e-carrera-9-con-calle-74-norte-4,Carrera 9 con Calle 74 Norte,2.486108,-76.561272,estimated
+e-carrera-9-con-carrera-10-1,Carrera 9 con Carrera 10,2.457582,-76.594658,estimated
+e-carrera-9-con-carrera-10-2,Carrera 9 con Carrera 10,2.457666,-76.594878,estimated
+e-carrera-9-con-carrera-12-1,Carrera 9 con Carrera 12,2.454361,-76.599944,estimated
+e-carrera-9-con-carrera-17a-norte-1,Carrera 9 con Carrera 17A Norte,2.454466,-76.599030,estimated
+e-carrera-9-con-carrera-9a-1,Carrera 9 con Carrera 9A,2.430311,-76.612819,estimated
+e-carrera-9-con-carretera-panamericana-1,Carrera 9 con Panamericana,2.492732,-76.558665,estimated
+e-carrera-9-con-carretera-panamericana-2,Carrera 9 con Panamericana,2.492674,-76.558855,estimated
+e-carrera-9-con-carretera-panamericana-3,Carrera 9 con Panamericana,2.491866,-76.558806,estimated
+e-carrera-9-con-carretera-panamericana-4,Carrera 9 con Panamericana,2.492317,-76.559016,estimated
+e-carrera-9-con-rotonda-guillermo-leon-valencia-1,Carrera 9 con Rotonda Guillermo León Valencia,2.482295,-76.563170,estimated
+e-carrera-9-con-rotonda-guillermo-leon-valencia-3,Carrera 9 con Rotonda Guillermo León Valencia,2.482750,-76.562977,estimated
+e-carrera-9-con-rotonda-portachuelo-1,Carrera 9 con Rotonda Portachuelo,2.490122,-76.559984,estimated
+e-carrera-9-con-rotonda-simon-bolivar-1,Carrera 9 con Rotonda Simón Bolívar,2.450936,-76.606765,estimated
+e-carrera-9-con-rotonda-simon-bolivar-2,Carrera 9 con Rotonda Simón Bolívar,2.452049,-76.604862,estimated
+e-carrera-9-con-transversal-7-1,Carrera 9 con Transversal 7,2.476778,-76.577564,estimated
+e-carrera-9-con-transversal-7-2,Carrera 9 con Transversal 7,2.476755,-76.577855,estimated
+e-carrera-9-con-via-interna-1,Carrera 9 con Vía Interna,2.488950,-76.560113,estimated
+e-carrera-9-con-via-interna-2,Carrera 9 con Vía Interna,2.488678,-76.560391,estimated
+e-carrera-9a-con-calle-24-1,Carrera 9A con Calle 24,2.430018,-76.613084,estimated
+e-carrera-9a-con-calle-28b-1,Carrera 9A con Calle 28B,2.427700,-76.614338,estimated
+e-carretera-panamericana-1,Panamericana,2.500385,-76.556853,estimated
+e-carretera-panamericana-13,Panamericana,2.501519,-76.555722,estimated
+e-carretera-panamericana-14,Panamericana,2.499747,-76.557750,estimated
+e-carretera-panamericana-2,Panamericana - Río Blanco,2.504543,-76.552405,estimated
+e-carretera-panamericana-3,Panamericana - Río Blanco,2.508249,-76.547475,estimated
+e-carretera-panamericana-4,Panamericana,2.509836,-76.545585,estimated
+e-carretera-panamericana-5,Panamericana,2.510526,-76.544709,estimated
+e-carretera-panamericana-6,Panamericana - Río Blanco,2.508885,-76.546864,estimated
+e-carretera-panamericana-7,Panamericana - Río Blanco,2.507239,-76.549003,estimated
+e-carretera-panamericana-8,Panamericana - Río Blanco,2.508242,-76.549965,estimated
+e-carretera-panamericana-9,Panamericana - Río Blanco,2.510287,-76.548256,estimated
+e-carretera-panamericana-cerca-de-calle-56-norte-1,Panamericana - La Rioja,2.492531,-76.580335,estimated
+e-carretera-panamericana-cerca-de-calle-56-norte-2,Panamericana - La Rioja,2.492836,-76.579878,estimated
+e-carretera-panamericana-cerca-de-calle-65-norte-1,Panamericana con Calle 65 Norte,2.496195,-76.572987,estimated
+e-carretera-panamericana-cerca-de-calle-78-norte-1,Panamericana - chamisales,2.495996,-76.565757,estimated
+e-carretera-panamericana-cerca-de-calle-78-norte-2,Panamericana con Calle 78 Norte,2.495778,-76.565338,estimated
+e-carretera-panamericana-cerca-de-calle-82-norte-1,Panamericana - Río Verde,2.494473,-76.560687,estimated
+e-carretera-panamericana-cerca-de-calle-82-norte-2,Panamericana - Río Verde,2.494948,-76.562860,estimated
+e-carretera-panamericana-cerca-de-calle-82-norte-3,Panamericana - Río Verde,2.494281,-76.560258,estimated
+e-carretera-panamericana-cerca-de-carrera-17-1,Panamericana - Campoalegre,2.491464,-76.582773,estimated
+e-carretera-panamericana-cerca-de-carrera-17-2,Panamericana - Campoalegre,2.491734,-76.582338,estimated
+e-carretera-panamericana-cerca-de-carrera-19-1,Panamericana - Río Verde,2.495148,-76.563242,estimated
+e-carretera-panamericana-cerca-de-carrera-20-1,Panamericana - La Rioja,2.494969,-76.575295,estimated
+e-carretera-panamericana-cerca-de-carrera-39d-2,Panamericana - Bosques de Occidente,2.451417,-76.638706,estimated
+e-carretera-panamericana-cerca-de-carrera-48-2,Panamericana - Bosques de Occidente,2.451673,-76.639054,estimated
+e-carretera-panamericana-cerca-de-carrera-9-1,Panamericana con Carrera 9,2.498172,-76.557996,estimated
+e-carretera-panamericana-cerca-de-carrera-9-3,Panamericana con Carrera 9,2.498416,-76.558176,estimated
+e-carretera-panamericana-cerca-de-carrera-9-4,Panamericana - Río Verde,2.497281,-76.558176,estimated
+e-carretera-panamericana-cerca-de-transversal-18d-1,Panamericana con Transversal 18D,2.434136,-76.621406,estimated
+e-carretera-panamericana-con-calle-1-1,Panamericana con Calle 1,2.458829,-76.639090,estimated
+e-carretera-panamericana-con-calle-1-2,Panamericana con Calle 1,2.460170,-76.638404,estimated
+e-carretera-panamericana-con-calle-18-1,Panamericana con Calle 18,2.448770,-76.635400,estimated
+e-carretera-panamericana-con-calle-5-1,Panamericana con Calle 5,2.456296,-76.639456,estimated
+e-carretera-panamericana-con-calle-5-2,Panamericana con Calle 5,2.455406,-76.639536,estimated
+e-carretera-panamericana-con-calle-5-5,Panamericana con Calle 5,2.454291,-76.639546,estimated
+e-carretera-panamericana-con-calle-52-norte-1,Panamericana con Calle 52 Norte,2.481100,-76.587900,estimated
+e-carretera-panamericana-con-calle-65-norte-1,Panamericana con Calle 65 Norte,2.497306,-76.570276,estimated
+e-carretera-panamericana-con-calle-78-norte-1,Panamericana con Calle 78 Norte,2.496633,-76.567620,estimated
+e-carretera-panamericana-con-calle-78-norte-2,Panamericana con Calle 78 Norte,2.496647,-76.567899,estimated
+e-carretera-panamericana-con-carrera-17-1,Panamericana con Carrera 17,2.431683,-76.620620,estimated
+e-carretera-panamericana-con-carrera-17-2,Panamericana con Carrera 17,2.490281,-76.585138,estimated
+e-carretera-panamericana-con-carrera-17-3,Panamericana con Carrera 17,2.490499,-76.584962,estimated
+e-carretera-panamericana-con-carrera-18-1,Panamericana con Carrera 18,2.435887,-76.623439,estimated
+e-carretera-panamericana-con-carrera-20-1,Panamericana con Carrera 20,2.493835,-76.577663,estimated
+e-carretera-panamericana-con-carrera-20-2,Panamericana con Carrera 20,2.494021,-76.577453,estimated
+e-carretera-panamericana-con-carrera-21b-1,Panamericana con Carrera 21B,2.437640,-76.625470,estimated
+e-carretera-panamericana-con-carrera-27-1,Panamericana con Carrera 27,2.439137,-76.630490,estimated
+e-carretera-panamericana-con-carrera-27-2,Panamericana con Carrera 27,2.440498,-76.631225,estimated
+e-carretera-panamericana-con-carrera-29-1,Panamericana con Carrera 29,2.441479,-76.631879,estimated
+e-carretera-panamericana-con-carrera-32-1,Panamericana con Carrera 32,2.444201,-76.632865,estimated
+e-carretera-panamericana-con-carrera-32-2,Panamericana con Carrera 32,2.442240,-76.632192,estimated
+e-carretera-panamericana-con-carrera-32-3,Panamericana con Carrera 32,2.444863,-76.632950,estimated
+e-carretera-panamericana-con-carrera-36-1,Panamericana con Carrera 36,2.446811,-76.633587,estimated
+e-carretera-panamericana-con-carrera-36-2,Panamericana con Carrera 36,2.447359,-76.633852,estimated
+e-carretera-panamericana-con-carrera-37-1,Panamericana con Carrera 37,2.448823,-76.635575,estimated
+e-carretera-panamericana-con-carrera-40a-1,Panamericana con Carrera 40A,2.449997,-76.636948,estimated
+e-carretera-panamericana-con-carrera-41-1,Panamericana con Carrera 41,2.450092,-76.636953,estimated
+e-carretera-panamericana-con-carrera-41-2,Panamericana con Carrera 41,2.449934,-76.637113,estimated
+e-carretera-panamericana-con-carrera-51-1,Panamericana con Carrera 51,2.461510,-76.636487,estimated
+e-carretera-panamericana-con-carrera-9-1,Panamericana con Carrera 9,2.495415,-76.558045,estimated
+e-carretera-panamericana-con-carrera-9-2,Panamericana con Carrera 9,2.495309,-76.558228,estimated
+e-carretera-panamericana-con-carrera-9-3,Panamericana con Carrera 9,2.493786,-76.558136,estimated
+e-carretera-panamericana-con-transversal-25-1,Panamericana con Transversal 25,2.438169,-76.628638,estimated
+e-carretera-panamericana-con-transversal-25-2,Panamericana con Transversal 25,2.438224,-76.628365,estimated
+e-carretera-panamericana-con-transversal-9-1,Panamericana con Transversal 9,2.488062,-76.586096,estimated
+e-carretera-panamericana-con-transversal-9-2,Panamericana con Transversal 9,2.487358,-76.586368,estimated
+e-cerca-de-calle-18-1,Sector Los Álamos de Occidente,2.447280,-76.635477,estimated
+e-cerca-de-calle-18a-1,Sector Los Álamos de Occidente,2.444608,-76.636868,estimated
+e-cerca-de-calle-18a-2,Sector Los Álamos de Occidente,2.446672,-76.635845,estimated
+e-cerca-de-calle-18a-3,Sector Los Álamos de Occidente,2.445595,-76.636961,estimated
+e-cerca-de-calle-22-1,Sector Atardecer de Occidente,2.443004,-76.637419,estimated
+e-cerca-de-calle-5-2,Calle 5,2.458986,-76.650834,estimated
+e-cerca-de-calle-5-3,Calle 5,2.458817,-76.650558,estimated
+e-cerca-de-calle-5-norte-1,Sector El Modelo,2.449909,-76.608400,estimated
+e-cerca-de-calle-71c-norte-1,Calle 71C Norte,2.471260,-76.547868,estimated
+e-cerca-de-calle-71c-norte-2,Calle 71C Norte,2.471387,-76.547150,estimated
+e-cerca-de-calle-72-norte-1,Calle 72 Norte,2.471190,-76.546981,estimated
+e-cerca-de-calle-72a-norte-1,Calle 72A Norte,2.470544,-76.546514,estimated
+e-cerca-de-calle-72c-norte-2,Calle 72C Norte,2.466273,-76.543234,estimated
+e-cerca-de-calle-72e-norte-1,Calle 72E Norte,2.467576,-76.544149,estimated
+e-cerca-de-calle-72e-norte-3,Calle 72E Norte,2.469058,-76.545230,estimated
+e-cerca-de-calle-72e-norte-4,Calle 72E Norte,2.468440,-76.544868,estimated
+e-cerca-de-calle-73-norte-1,Calle 73 Norte,2.503921,-76.576777,estimated
+e-cerca-de-calle-73-norte-2,Calle 73 Norte,2.504290,-76.577225,estimated
+e-cerca-de-calle-74-norte-1,Calle 74 Norte (Terraplaza),2.486114,-76.560137,estimated
+e-cerca-de-carrera-12-1,Carrera 12,2.417563,-76.618270,estimated
+e-cerca-de-carrera-12-2,Carrera 12,2.418435,-76.620086,estimated
+e-cerca-de-carrera-12-3,Sector Las veraneras,2.420090,-76.618621,estimated
+e-cerca-de-carrera-12-4,Sector Las veraneras,2.419814,-76.616651,estimated
+e-cerca-de-carrera-12-5,Sector Las veraneras,2.420158,-76.619235,estimated
+e-cerca-de-carrera-12-6,Carrera 12,2.418185,-76.619775,estimated
+e-cerca-de-carrera-12-7,Carrera 12,2.417402,-76.618427,estimated
+e-cerca-de-carrera-29b-1,Sector La Playa,2.439712,-76.636825,estimated
+e-cerca-de-carrera-29c-1,Carrera 29C,2.442052,-76.637536,estimated
+e-cerca-de-carrera-29c-2,Sector La Playa,2.440685,-76.636815,estimated
+e-cerca-de-carrera-3-1,Sector Julumito,2.484791,-76.648239,estimated
+e-cerca-de-carrera-3-2,Sector Julumito,2.486353,-76.650361,estimated
+e-cerca-de-carrera-3-4,Sector Julumito,2.484770,-76.648309,estimated
+e-cerca-de-carrera-6-3,Carrera 6,2.471356,-76.578147,estimated
+e-cerca-de-carrera-6-4,Carrera 6,2.471440,-76.578201,estimated
+e-cerca-de-carretera-panamericana-1,Panamericana,2.510831,-76.543363,estimated
+e-cerca-de-carretera-panamericana-10,Sector Bosques de Occidente,2.452131,-76.639655,estimated
+e-cerca-de-carretera-panamericana-2,Panamericana,2.511321,-76.542188,estimated
+e-cerca-de-carretera-panamericana-3,Sector Río Blanco,2.505843,-76.551062,estimated
+e-cerca-de-carretera-panamericana-4,Panamericana,2.498736,-76.572037,estimated
+e-cerca-de-carretera-panamericana-6,Panamericana,2.497502,-76.571144,estimated
+e-cerca-de-carretera-panamericana-7,Panamericana,2.499790,-76.573113,estimated
+e-cerca-de-carretera-panamericana-8,Sector Bosques de Occidente,2.452308,-76.639607,estimated
+e-cerca-de-carretera-panamericana-9,Sector Bosques de Occidente,2.451125,-76.641083,estimated
+e-complejo-deportivo-1,Complejo Deportivo,2.491873,-76.595666,estimated
+e-diagonal-6-este-con-calle-17-bis-1,Diagonal 6 Este con Calle 17 Bis,2.430621,-76.600492,estimated
+e-figueroa-1,Figueroa,2.445249,-76.664210,estimated
+e-la-chirimia-1,La Chirimía,2.437240,-76.616134,estimated
+e-la-paz-1,La Paz,2.475648,-76.557018,estimated
+e-lame-1,Lame,2.469976,-76.545843,estimated
+e-las-guacas-1,Las Guacas,2.450905,-76.517170,estimated
+e-lomas-de-comfacauca-1,Lomas de Comfacauca,2.460788,-76.634359,estimated
+e-lomas-de-comfacauca-2,Lomas de Comfacauca,2.460213,-76.634335,estimated
+e-lomas-de-granada-1,Lomas de Granada,2.459627,-76.643945,estimated
+e-lomas-de-granada-2,Lomas de Granada,2.455888,-76.642537,estimated
+e-lomas-de-granada-3,Lomas de Granada,2.455706,-76.643717,estimated
+e-lomas-de-granada-4,Lomas de Granada,2.459874,-76.646558,estimated
+e-los-dos-brazos-1,Los Dos Brazos,2.415358,-76.618707,estimated
+e-los-llanos-1,Los Llanos,2.463896,-76.541994,estimated
+e-los-sauces-1,Los Sauces,2.429827,-76.601758,estimated
+e-los-tendidos-1,Los Tendidos,2.496575,-76.667889,estimated
+e-matamoros-1,Matamoros,2.474664,-76.555207,estimated
+e-matamoros-2,Matamoros,2.473545,-76.555703,estimated
+e-matamoros-3,Matamoros,2.476436,-76.554464,estimated
+e-matamoros-4,Matamoros,2.476276,-76.553494,estimated
+e-megacolegio-1,Megacolegio,2.470637,-76.547458,estimated
+e-megacolegio-2,Megacolegio,2.471494,-76.547243,estimated
+e-penitenciaria-san-isidro-1,Penitenciaría San Isidro,2.469097,-76.546228,estimated
+e-rio-blanco-1,Río Blanco,2.506152,-76.550137,estimated
+e-rio-blanco-2,Río Blanco,2.505848,-76.551461,estimated
+e-rotonda-aeropuerto-con-transversal-9-norte-1,Rotonda Aeropuerto con Transversal 9 Norte,2.450071,-76.609341,estimated
+e-rotonda-simon-bolivar-con-carrera-9-1,Rotonda Simón Bolívar con Carrera 9,2.451680,-76.604948,estimated
+e-san-francisco-1,San Francisco,2.479306,-76.594164,estimated
+e-san-millan-1,San Millán,2.511944,-76.536202,estimated
+e-sede-translibertad-1,Sede Translibertad,2.455236,-76.641111,estimated
+e-sede-translibertad-2,Sede Translibertad,2.455154,-76.640480,estimated
+e-sede-transpubenza-1,Sede Transpubenza,2.455236,-76.641111,estimated
+e-sede-transpubenza-2,Sede Transpubenza,2.459214,-76.637240,estimated
+e-terraplaza-1,Terraplaza,2.489379,-76.559966,estimated
+e-transversal-21-con-carrera-24-1,Transversal 21 con Carrera 24,2.439883,-76.628323,estimated
+e-transversal-9-cerca-de-carrera-17-1,Transversal 9 con Carrera 17,2.489690,-76.590868,estimated
+e-transversal-9-cerca-de-carrera-17-2,Transversal 9 con Carrera 17,2.489130,-76.590081,estimated
+e-transversal-9-cerca-de-carretera-panamericana-1,Transversal 9 - Torres de Milano,2.488316,-76.588613,estimated
+e-transversal-9-con-calle-49a-norte-1,Transversal 9 con Calle 49A Norte,2.486560,-76.584742,estimated
+e-transversal-9-con-calle-56-norte-1,Transversal 9 con Calle 56 Norte (Monserrat Plaza),2.485451,-76.582342,estimated
+e-transversal-9-con-calle-56-norte-2,Transversal 9 con Calle 56 Norte (Monserrat Plaza),2.484843,-76.581597,estimated
+e-transversal-9-con-calle-57-norte-1,Transversal 9 con Calle 57 Norte,2.484232,-76.579933,estimated
+e-transversal-9-con-calle-60-norte-2,Transversal 9 con Calle 60 Norte,2.483231,-76.578295,estimated
+e-transversal-9-con-calle-60a-norte-1,Transversal 9 con Calle 60A Norte,2.483045,-76.577562,estimated
+e-transversal-9-con-calle-62-norte-1,Transversal 9 con Calle 62 Norte,2.481934,-76.575745,estimated
+e-transversal-9-con-calle-62-norte-2,Transversal 9 con Calle 62 Norte,2.481957,-76.575435,estimated
+e-transversal-9-con-carretera-panamericana-2,Transversal 9 con Panamericana,2.487796,-76.587761,estimated
+e-transversal-9-con-transversal-9a-1,Transversal 9 con Transversal 9A,2.486016,-76.583927,estimated
+e-transversal-9-norte-cerca-de-carrera-12-1,Transversal 9 Norte - El Cadillal,2.448875,-76.611712,estimated
+e-transversal-9-norte-con-carrera-17-1,Transversal 9 Norte con Carrera 17,2.448277,-76.612438,estimated
+e-transversal-9-norte-con-rotonda-aeropuerto-1,Transversal 9 Norte con Rotonda Aeropuerto,2.449689,-76.609450,estimated
+e-variante-sur-cerca-de-carrera-17-1,Variante Sur con Carrera 17,2.435493,-76.616505,estimated
+e-variante-sur-con-calle-10-este-1,Variante Sur con Calle 10 Este,2.435224,-76.598079,estimated
+e-variante-sur-con-calle-13-1,Variante Sur con Calle 13,2.433017,-76.599379,estimated
+e-variante-sur-con-calle-15-1,Variante Sur con Calle 15,2.432026,-76.599965,estimated
+e-variante-sur-con-calle-17-1,Variante Sur con Calle 17,2.434557,-76.614199,estimated
+e-via-rural-1,Sector Julumito,2.494791,-76.662079,estimated
+e-via-rural-10,Sector Chozas,2.439980,-76.654429,estimated
+e-via-rural-11,Sector La Playa,2.439417,-76.648612,estimated
+e-via-rural-12,Sector La Playa,2.438852,-76.643200,estimated
+e-via-rural-13,Sector La Playa,2.438391,-76.637649,estimated
+e-via-rural-14,Sector La Playa,2.438073,-76.637013,estimated
+e-via-rural-15,Sector La Playa,2.438589,-76.639360,estimated
+e-via-rural-16,Sector La Playa,2.438137,-76.644410,estimated
+e-via-rural-17,Sector La Playa,2.439380,-76.649755,estimated
+e-via-rural-18,Sector Chozas,2.440374,-76.655057,estimated
+e-via-rural-19,Sector Chozas,2.441928,-76.660019,estimated
+e-via-rural-2,Sector Julumito,2.489992,-76.658257,estimated
+e-via-rural-23,Sector Julumito,2.490857,-76.659062,estimated
+e-via-rural-24,Sector Julumito,2.492956,-76.660627,estimated
+e-via-rural-29,Sector Voces de Esperanza,2.479596,-76.664531,estimated
+e-via-rural-3,Sector Julumito,2.487997,-76.653070,estimated
+e-via-rural-30,Sector Voces de Esperanza,2.479112,-76.667024,estimated
+e-via-rural-31,Sector Voces de Esperanza,2.478964,-76.669623,estimated
+e-via-rural-32,Sector Cajete,2.477583,-76.671764,estimated
+e-via-rural-34,Sector Cajete,2.478479,-76.680621,estimated
+e-via-rural-35,Sector Cajete,2.476110,-76.675339,estimated
+e-via-rural-36,Sector Cajete,2.478527,-76.669871,estimated
+e-via-rural-37,Sector Voces de Esperanza,2.479058,-76.667440,estimated
+e-via-rural-38,Sector Voces de Esperanza,2.479522,-76.664862,estimated
+e-via-rural-39,Sector Voces de Esperanza,2.478276,-76.662624,estimated
+e-via-rural-4,Sector Julumito,2.486781,-76.650719,estimated
+e-via-rural-40,Sector Voces de Esperanza,2.473248,-76.659094,estimated
+e-via-rural-41,Sector Voces de Esperanza,2.471158,-76.657501,estimated
+e-via-rural-42,Sector Voces de Esperanza,2.468660,-76.656569,estimated
+e-via-rural-43,Sector Lomas de Granada,2.464171,-76.652992,estimated
+e-via-rural-44,Sector Las Guacas,2.450551,-76.519718,estimated
+e-via-rural-45,Sector Las Guacas,2.454142,-76.523780,estimated
+e-via-rural-46,Sector Las Guacas,2.454883,-76.526047,estimated
+e-via-rural-47,Sector Las Guacas,2.456534,-76.528126,estimated
+e-via-rural-48,Sector Las Guacas,2.460025,-76.533001,estimated
+e-via-rural-49,Sector Pisojé Alto,2.462065,-76.538135,estimated
+e-via-rural-5,Sector Julumito,2.487864,-76.652594,estimated
+e-via-rural-52,Sector Pisojé Alto,2.461900,-76.537334,estimated
+e-via-rural-53,Sector Las Guacas,2.459325,-76.532197,estimated
+e-via-rural-54,Sector Las Guacas,2.455540,-76.527247,estimated
+e-via-rural-55,Sector Las Guacas,2.454062,-76.525122,estimated
+e-via-rural-56,Sector Lomas de Granada,2.464011,-76.652971,estimated
+e-via-rural-57,Sector Voces de Esperanza,2.468725,-76.656526,estimated
+e-via-rural-58,Sector Voces de Esperanza,2.471268,-76.657476,estimated
+e-via-rural-59,Sector Voces de Esperanza,2.473389,-76.659174,estimated
+e-via-rural-6,Sector Julumito,2.489224,-76.654773,estimated
+e-via-rural-60,Sector Voces de Esperanza,2.478716,-76.662936,estimated
+e-via-rural-65,Sector Cajete,2.477480,-76.676675,estimated
+e-via-rural-66,Sector Pisojé Alto,2.463966,-76.542078,estimated
+e-via-rural-9,Sector Chozas,2.442044,-76.659650,estimated
+osm-11833356593,Carrera 9 con Calle 19,2.432216,-76.612165,osm
+osm-5349944670,Carrera 9 con Calle 18 Norte,2.455360,-76.597926,osm
+osm-7359981012,Carrera 9 con Calle 25 Norte,2.459909,-76.592925,osm

@@ -1,42 +1,42 @@
 # GTFS Popayán
 
-Research for an independently sourced GTFS feed for the current transporte público colectivo (TPC), not the future SETP.
+GTFS feed for the city buses of Popayán, Cauca, Colombia.
 
-## Scope
+**Download:** https://github.com/ColombiaTransit/gtfs-popayan/releases/latest/download/gtfs-popayan.zip
 
-The municipal development plan 2024–2027 (PDF page 285) records 24 routes operating since 2022. A municipal council report in 2026 also records 24 routes and 388 vehicles. Use 24 as the provisional route-family audit target, not a confirmed count of GTFS variants.
+This feed is unofficial. The 24 routes and their headways come from a field study of 2022 and may have changed. All stops and passing times are estimates. The [release notes](https://github.com/ColombiaTransit/gtfs-popayan/releases/latest) list all assumptions.
 
-Provisional agency IDs: TL (Translibertad), TT (Transtambo), SC (Sotracauca Mettro), TP (Transpubenza).
+| Company | Routes |
+|---|---|
+| Sotracauca Mettro | 1, 2, 7, 8, 9 |
+| Translibertad | 1, 2, 3, 4, 7 and minibus 1M, 3M, 5M |
+| Transpubenza | 1, 2, 6, 8 and minibus 5M, 8M, 9M, 10M |
+| Transtambo | 1, 4, 6 |
 
-## Sources
+The planned system of the city (SETP) is not in this feed. It does not run yet.
 
-| Source | Status |
-| --- | --- |
-| [Municipal development plan](https://www.popayan.gov.co/SecretariasyEntidades/secPlaneacion/Documents/Documento%20PDM%20Popay%C3%A1n%202024-2027%20ultima%20version.pdf#page=285) | Scope and historical count |
-| [Council report, 2026](https://www.concejodepopayan.gov.co/news/show/title/concejo-de-popay-n-exige-resultados-concretos-para-destrabar-la-implementaci-n-del-setp/src/%40random658aef0a5dabf) | Corroborates route count |
-| [SIGPOP municipal stops](https://sig.popayan.gov.co/serverwa/rest/services/Hosted/Paraderos_/FeatureServer/0) | Point layer; count, date, current operation and reuse rights pending |
-| [2018 transport study](https://repositorio.uniautonoma.edu.co/bitstream/handle/123456789/57/T%20A-M%20244%202018.pdf#page=38) | Historical authorized and observed routes; find underlying official acts; not a current timetable |
-| OpenStreetMap | ODbL, attribution required; coverage audit pending |
-| [Urbix](https://github.com/tenoriobolanosjuandiego8-glitch/Urbix) | No license detected; research lead only; no data/code imported |
-| Moovit | Comparison only; no data imported |
+## Building and releasing
 
-## Method
+```sh
+pip install 'holidays>=0.60,<1'
+python scripts/build_gtfs.py
+```
 
-1. Obtain current municipal route authorizations and route geometry or street itineraries, reconcile route families and variants.
-2. Check municipal stop layer and OSM coverage; verify reuse rights before incorporating municipal data.
-3. Reconstruct independently sourced geometry on the road network, retaining provenance. Use Flex only where flag-stop operation is supported by evidence.
-4. Obtain frequencies and service windows by day type; clearly mark any estimates. Colombian holidays via Python holidays.
-5. Build and validate GTFS; no release until data provenance and service coverage are reviewed.
+This writes `build/gtfs-popayan.zip` from the tables in `data/`. The calendar covers three months from the build date; use `--start` for another date. [PROVENANCE.md](data/PROVENANCE.md) describes every table and how it was made.
 
-## Historical editor preview — not a passenger feed
+*Build and validate GTFS* does the same with tests and the MobilityData validator. *Release GTFS* publishes the feed when the data or scripts change on `main`, and every month to extend the calendar. The download address stays the same.
 
-The historical prerelease workflow builds an **incomplete, expired historical GTFS for editing**. Version 0.1 contains four routes; version 0.2 adds SC2M and TP2BT for six routes (12 candidate directions). It must not be used by journey planners or advertised as current service.
+## Research
 
-- The original survey data is from 2022; exact active routes in 2026 are unresolved. The user authorized reuse of the supplied source data, but source documents and map images are not redistributed.
-- Route candidates were independently reconstructed on OSM and checked by GraphHopper. Passing geometry QA does not establish historical or current operation.
-- Service dates are April–June 2022, weekday examples only; intervals and cycle times derive from 2022 field studies, service windows from 2015 records are illustrative, and directional times are estimates. Colombian weekday holidays are excluded.
-- OSM stop objects near the candidate paths and explicit geometric endpoint references are included only for editing; **all pickup and drop-off are disabled**. No actual stop-to-route assignment is verified. No Flex operation is inferred.
-- Batch research produces additional unreviewed route hypotheses as separate GeoJSON and diagnostic JSON, not in the GTFS.
-- OSM-derived data: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0. Source inputs and reconstruction code remain available in this repository; release reports pin geometry artifacts. The municipal stop layer remains unavailable.
+- [Values of the field study of 2022](research/field-studies-2022.csv) and its street lists for [Sotracauca](research/itineraries-2022-sotracauca.json), [Translibertad](research/itineraries-2022-translibertad.json), [Transpubenza](research/itineraries-2022-transpubenza.json) and [Transtambo](research/itineraries-2022-transtambo.json)
+- [Number of routes in 2026](research/tpc-2026-fet-evidence.md) and [current service](research/current-service-followup-2026.md)
+- [Sources for stops](research/2023-2026-followup-and-stop-sources.md) and [for hours and fares](research/operations-and-fares-sources.md)
 
-The workflow publishes a historical prerelease only after zero MobilityData validator errors; it is never promoted to `latest`. A current passenger GTFS remains blocked on current route inventory, reliable stop assignments and day-type service windows.
+The notes mention scripts and data that are no longer in the repository. They are in the history, up to commit `1bdf2d0`.
+
+## Next steps
+
+- Ask the Secretaría de Tránsito for the list of the 24 active routes, with hours and weekend service.
+- Find the route of Transpubenza 11 and Transtambo 3.
+- Find the municipal list of stops.
+- Check if Transpubenza 9M goes to La Venta again.
