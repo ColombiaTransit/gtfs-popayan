@@ -1485,7 +1485,7 @@ tl5m-1,tl5m,1,57,e-calle-2-con-carrera-52-1,17060.4,3333,Lomas de Comfacauca
 tl5m-1,tl5m,1,58,e-carretera-panamericana-con-calle-1-1,17657.1,3440,Lomas de Comfacauca
 tl5m-1,tl5m,1,59,e-carretera-panamericana-con-carrera-51-1,18093.8,3527,Lomas de Comfacauca
 tl5m-1,tl5m,1,60,e-lomas-de-comfacauca-2,18465.3,3602,Lomas de Comfacauca
-tp1bt-0,tp1bt,0,1,e-sede-transpubenza-1,0.0,0,La Paz
+tp1bt-0,tp1bt,0,1,e-sede-translibertad-1,0.0,0,La Paz
 tp1bt-0,tp1bt,0,2,e-calle-5-con-carrera-48-4,233.1,52,La Paz
 tp1bt-0,tp1bt,0,3,e-calle-5-con-calle-5a-2,525.1,118,La Paz
 tp1bt-0,tp1bt,0,4,e-calle-5-con-calle-6-1,810.1,182,La Paz
@@ -1575,8 +1575,8 @@ tp1bt-1,tp1bt,1,41,e-carrera-37-con-carretera-panamericana-1,12721.7,2773,Sede T
 tp1bt-1,tp1bt,1,42,e-carretera-panamericana-con-carrera-41-1,12971.7,2829,Sede Transpubenza
 tp1bt-1,tp1bt,1,43,e-carretera-panamericana-cerca-de-carrera-39d-2,13221.7,2885,Sede Transpubenza
 tp1bt-1,tp1bt,1,44,e-brisas-de-pubenza-1,13639.1,2979,Sede Transpubenza
-tp1bt-1,tp1bt,1,45,e-sede-transpubenza-1,13855.9,3029,Sede Transpubenza
-tp2bt-0,tp2bt,0,1,e-sede-transpubenza-1,0.0,0,Atardeceres de la Pradera
+tp1bt-1,tp1bt,1,45,e-sede-translibertad-1,13855.9,3029,Sede Transpubenza
+tp2bt-0,tp2bt,0,1,e-sede-translibertad-1,0.0,0,Atardeceres de la Pradera
 tp2bt-0,tp2bt,0,2,e-carretera-panamericana-con-calle-5-5,300.0,78,Atardeceres de la Pradera
 tp2bt-0,tp2bt,0,3,e-carretera-panamericana-cerca-de-carrera-48-2,599.9,157,Atardeceres de la Pradera
 tp2bt-0,tp2bt,0,4,e-carretera-panamericana-con-carrera-41-2,899.9,235,Atardeceres de la Pradera
@@ -1687,8 +1687,8 @@ tp2bt-1,tp2bt,1,52,e-carretera-panamericana-con-calle-18-1,17002.4,4156,Sede Tra
 tp2bt-1,tp2bt,1,53,e-carretera-panamericana-con-carrera-41-1,17229.1,4216,Sede Transpubenza
 tp2bt-1,tp2bt,1,54,e-carretera-panamericana-cerca-de-carrera-39d-2,17473.6,4280,Sede Transpubenza
 tp2bt-1,tp2bt,1,55,e-brisas-de-pubenza-1,17891.0,4389,Sede Transpubenza
-tp2bt-1,tp2bt,1,56,e-sede-transpubenza-1,18143.1,4454,Sede Transpubenza
-tp6bt-0,tp6bt,0,1,e-sede-transpubenza-1,0.0,0,Matamoros
+tp2bt-1,tp2bt,1,56,e-sede-translibertad-1,18143.1,4454,Sede Transpubenza
+tp6bt-0,tp6bt,0,1,e-sede-translibertad-1,0.0,0,Matamoros
 tp6bt-0,tp6bt,0,2,e-calle-5-con-carrera-48-4,233.1,60,Matamoros
 tp6bt-0,tp6bt,0,3,e-calle-5-con-calle-5a-2,525.1,136,Matamoros
 tp6bt-0,tp6bt,0,4,e-calle-5-con-calle-6-1,810.1,209,Matamoros
@@ -1804,8 +1804,8 @@ tp6bt-1,tp6bt,1,54,e-carrera-41-con-calle-2b-1,15405.5,3965,Sede Transpubenza
 tp6bt-1,tp6bt,1,55,e-carrera-42-con-calle-2-este-1,15709.2,4044,Sede Transpubenza
 tp6bt-1,tp6bt,1,56,e-calle-5-con-carrera-45a-2,16023.1,4125,Sede Transpubenza
 tp6bt-1,tp6bt,1,57,e-calle-5-con-carrera-48-2,16271.8,4189,Sede Transpubenza
-tp6bt-1,tp6bt,1,58,e-sede-transpubenza-1,16642.5,4284,Sede Transpubenza
-tp8bt-0,tp8bt,0,1,e-sede-transpubenza-1,0.0,0,Terraplaza
+tp6bt-1,tp6bt,1,58,e-sede-translibertad-1,16642.5,4284,Sede Transpubenza
+tp8bt-0,tp8bt,0,1,e-sede-translibertad-1,0.0,0,Terraplaza
 tp8bt-0,tp8bt,0,2,e-calle-5-con-carrera-48-4,246.5,64,Terraplaza
 tp8bt-0,tp8bt,0,3,e-calle-5-con-calle-5a-2,538.5,139,Terraplaza
 tp8bt-0,tp8bt,0,4,e-calle-5-con-calle-6-1,823.4,212,Terraplaza
@@ -1925,7 +1925,7 @@ tp8bt-1,tp8bt,1,61,e-carrera-37-con-carretera-panamericana-1,17850.4,4593,Sede T
 tp8bt-1,tp8bt,1,62,e-carretera-panamericana-con-carrera-41-1,18088.1,4655,Sede Transpubenza
 tp8bt-1,tp8bt,1,63,e-carretera-panamericana-cerca-de-carrera-39d-2,18332.6,4718,Sede Transpubenza
 tp8bt-1,tp8bt,1,64,e-brisas-de-pubenza-1,18749.9,4826,Sede Transpubenza
-tp8bt-1,tp8bt,1,65,e-sede-transpubenza-1,18980.2,4885,Sede Transpubenza
+tp8bt-1,tp8bt,1,65,e-sede-translibertad-1,18980.2,4885,Sede Transpubenza
 tp5m-0,tp5m,0,1,e-matamoros-4,0.0,0,Los Sauces
 tp5m-0,tp5m,0,2,e-carrera-4-con-calle-73g-norte-1,312.4,73,Los Sauces
 tp5m-0,tp5m,0,3,e-carrera-4-con-calle-71a-norte-1,625.5,146,Los Sauces
