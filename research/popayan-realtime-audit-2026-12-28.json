@@ -1,0 +1,103 @@
+{
+  "sha256": "5adcff4660c1564bb4d3ee16e4ac8c12cec18d9cbcf50993a93a4f543e456993",
+  "counts": {
+    "agency": 4,
+    "routes": 24,
+    "trips": 144,
+    "stops": 753,
+    "stop_times": 8145,
+    "shapes": 16251,
+    "frequencies": 144,
+    "calendar": 3,
+    "calendar_dates": 6
+  },
+  "route_types": {
+    "3": 24
+  },
+  "routes_by_agency": {
+    "sotracauca": 5,
+    "translibertad": 8,
+    "transpubenza": 8,
+    "transtambo": 3
+  },
+  "route_ids": [
+    "sc1m",
+    "sc2m",
+    "sc7m",
+    "sc8m",
+    "sc9m",
+    "tl1bt",
+    "tl1m",
+    "tl2bt",
+    "tl3bt",
+    "tl3m",
+    "tl4bt",
+    "tl5m",
+    "tl7bt",
+    "tp10m",
+    "tp1bt",
+    "tp2bt",
+    "tp5m",
+    "tp6bt",
+    "tp8bt",
+    "tp8m",
+    "tp9m",
+    "tt1m",
+    "tt4m",
+    "tt6m"
+  ],
+  "ambiguous_short_names": {
+    "1": [
+      "sc1m",
+      "tl1bt",
+      "tp1bt",
+      "tt1m"
+    ],
+    "2": [
+      "sc2m",
+      "tl2bt",
+      "tp2bt"
+    ],
+    "4": [
+      "tl4bt",
+      "tt4m"
+    ],
+    "5M": [
+      "tl5m",
+      "tp5m"
+    ],
+    "6": [
+      "tp6bt",
+      "tt6m"
+    ],
+    "7": [
+      "sc7m",
+      "tl7bt"
+    ],
+    "8": [
+      "sc8m",
+      "tp8bt"
+    ]
+  },
+  "agency_timezones": [
+    "America/Bogota"
+  ],
+  "frequency_exact_times": {
+    "0": 144
+  },
+  "unmatched_trip_route_ids": [],
+  "unmatched_frequency_trip_ids": [],
+  "unmatched_stop_time_trip_ids": [],
+  "unmatched_stop_time_stop_ids": [],
+  "feed_info": [
+    {
+      "feed_publisher_name": "ColombiaTransit",
+      "feed_publisher_url": "https://colombiatransit.co",
+      "feed_lang": "es",
+      "feed_start_date": "20261222",
+      "feed_end_date": "20270321",
+      "feed_version": "20261222",
+      "feed_contact_url": "https://github.com/ColombiaTransit/gtfs-popayan/issues"
+    }
+  ]
+}

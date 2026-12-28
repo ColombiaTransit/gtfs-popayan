@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-28",
+  "requests": {
+    "release": {
+      "url": "https://github.com/ColombiaTransit/gtfs-popayan/releases/download/v2026.12.22-1/gtfs-popayan.zip",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "bytes": 262912,
+      "sha256": "5adcff4660c1564bb4d3ee16e4ac8c12cec18d9cbcf50993a93a4f543e456993"
+    },
+    "operations": {
+      "url": "https://movilidadfutura.gov.co/procesos/operaciones/",
+      "status": 200,
+      "final_url": "https://movilidadfutura.gov.co/procesos/operaciones/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 104955,
+      "sha256": "e2f08661a98accca5e9a8de38d8d1df579481b3c50577ba41b0698024e1e9e8f"
+    },
+    "open_data": {
+      "url": "https://movilidadfutura.gov.co/datos-abiertos/",
+      "status": 200,
+      "final_url": "https://movilidadfutura.gov.co/datos-abiertos/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 106289,
+      "sha256": "be7fae4c4b8d50bc6087657394db0a754fb22f3a3eca057bd6b2945016c4f043"
+    },
+    "rapidotambo": {
+      "url": "https://rapidotambo.com.co/urbano/",
+      "status": 200,
+      "final_url": "https://rapidotambo.com.co/urbano/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 222317,
+      "sha256": "00de8527b38a369a95359d9821e740e979e6bb6d5b6a3087625136444ae1dde0"
+    },
+    "sotracauca": {
+      "url": "https://sotracauca.wixsite.com/sotracaucamettro/nuestras-rutas",
+      "status": 200,
+      "final_url": "https://sotracauca.wixsite.com/sotracaucamettro/nuestras-rutas",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 366581,
+      "sha256": "432f26de8cb5da87856ce6ce0e387545c97666c81c0cd18a5fb80cfacf525b26"
+    },
+    "news_rss": {
+      "url": "https://movilidadfutura.gov.co/feed/",
+      "status": 200,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "bytes": 37036,
+      "sha256": "d0ec6af3349c1e012d6d29a4daeffad914c0115c9bec5e04e567d2871d159553",
+      "root": "rss",
+      "items": 10,
+      "first_items": [
+        {
+          "title": "CONCURSO DE MERITOS ABIERTO No.05 DE 2020 – (CONSULTORIA PATIOS Y TALLERES)",
+          "date": "Mon, 14 Dec 2020 15:04:41 +0000"
+        },
+        {
+          "title": "Invitación a presentar expresiones de interés servicios de consultoría",
+          "date": "Mon, 19 Oct 2020 17:40:54 +0000"
+        },
+        {
+          "title": "Se inician obras en el Sector Histórico de Popayán",
+          "date": "Thu, 15 Oct 2020 20:45:21 +0000"
+        }
+      ]
+    }
+  }
+}
