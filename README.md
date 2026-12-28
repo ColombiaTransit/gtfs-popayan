@@ -40,3 +40,7 @@ The notes mention scripts and data that are no longer in the repository. They ar
 - Find the route of Transpubenza 11 and Transtambo 3.
 - Find the municipal list of stops.
 - Check if Transpubenza 9M goes to La Venta again.
+
+## Realtime research
+
+[Popayán realtime audit (2026-12-28)](research/popayan-realtime-2026-12-28.md): official fleet technology pilot, Urbix source and simulation caveat, current GTFS identifier audit, and follow-up request. No verified production realtime feed yet.
